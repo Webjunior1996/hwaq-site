@@ -6,7 +6,10 @@ window.hwaqLangFiles.tg = {
         "sidebarObjectRequired": "Лутфан объект пешниҳод кунед, масалан {icon: html}.",
         "html2canvasMissing": "html2canvas талаб карда мешавад. Барои кушодани саҳифаи боргирӣ тугмаи ОК-ро пахш кунед.",
         "componentPreparing": "Қисмат дар ҳоли омодагӣ аст.",
-        "close": "Пӯшидан"
+        "close": "Пӯшидан",
+        "formDataError": "Маълумоти шаклро хондан мумкин нест.",
+        "submitFailed": "Ирсол ноком шуд.",
+        "networkError": "Хатои шабака. Лутфан аз нав кӯшиш кунед."
     },
     "popUps": {
         "title": "Фикру мулоҳиза фиристодан",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.tg = {
         "phone": "Телефон",
         "company": "Ширкат",
         "message": "Паём",
-        "send": "Фиристодан"
+        "send": "Фиристодан",
+    "selectPlaceholder": "Интихоб кунед",
+    "fileUploadAriaLabel": "Барои боргузорӣ файлҳоро интихоб кунед ё ба ин ҷо кашед",
+    "fileUploadTitle": "Барои интихоби файл пахш кунед ё онро ба ин ҷо кашед",
+    "fileUploadSubtitle": "Боргузории файлҳо дастгирӣ мешавад",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Ҳамаро пӯшидан",

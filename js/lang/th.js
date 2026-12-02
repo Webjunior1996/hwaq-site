@@ -6,7 +6,10 @@ window.hwaqLangFiles.th = {
         "sidebarObjectRequired": "โปรดระบุอ็อบเจ็กต์ เช่น {icon: html}",
         "html2canvasMissing": "ต้องใช้ html2canvas คลิกตกลงเพื่อเปิดหน้าดาวน์โหลด",
         "componentPreparing": "กำลังเตรียมส่วนประกอบ",
-        "close": "ปิด"
+        "close": "ปิด",
+        "formDataError": "ไม่สามารถอ่านข้อมูลแบบฟอร์มได้",
+        "submitFailed": "ส่งไม่สำเร็จ",
+        "networkError": "เกิดข้อผิดพลาดของเครือข่าย โปรดลองอีกครั้ง"
     },
     "popUps": {
         "title": "ส่งความคิดเห็น",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.th = {
         "phone": "โทรศัพท์",
         "company": "บริษัท",
         "message": "ข้อความ",
-        "send": "ส่ง"
+        "send": "ส่ง",
+    "selectPlaceholder": "โปรดเลือก",
+    "fileUploadAriaLabel": "เลือกหรือลากไฟล์มาที่นี่เพื่ออัปโหลด",
+    "fileUploadTitle": "คลิกเพื่อเลือกไฟล์หรือลากไฟล์มาที่นี่",
+    "fileUploadSubtitle": "รองรับการอัปโหลดไฟล์",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ปิดทั้งหมด",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.sw = {
         "sidebarObjectRequired": "Tafadhali toa kitu, kwa mfano {icon: html}.",
         "html2canvasMissing": "html2canvas inahitajika. Bofya OK kufungua ukurasa wa kupakua.",
         "componentPreparing": "Kipengele kinatayarishwa.",
-        "close": "Funga"
+        "close": "Funga",
+        "formDataError": "Imeshindwa kusoma data ya fomu.",
+        "submitFailed": "Uwasilishaji umeshindikana.",
+        "networkError": "Hitilafu ya mtandao. Tafadhali jaribu tena."
     },
     "popUps": {
         "title": "Tuma maoni",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sw = {
         "phone": "Simu",
         "company": "Kampuni",
         "message": "Ujumbe",
-        "send": "Tuma"
+        "send": "Tuma",
+    "selectPlaceholder": "Chagua",
+    "fileUploadAriaLabel": "Chagua au dondosha faili za kupakia",
+    "fileUploadTitle": "Bofya kuchagua faili au iburute hapa",
+    "fileUploadSubtitle": "Upakiaji wa faili unaungwa mkono",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Funga Zote",

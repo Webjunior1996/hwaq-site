@@ -6,7 +6,10 @@ window.hwaqLangFiles.mi = {
         "sidebarObjectRequired": "Tēnā, homai tētahi ahanoa, hei tauira {icon: html}.",
         "html2canvasMissing": "E hiahiatia ana te html2canvas. Pāwhiritia te OK hei whakatuwhera i te whārangi tikiake.",
         "componentPreparing": "Kei te whakaritea te wāhanga.",
-        "close": "Katia"
+        "close": "Katia",
+        "formDataError": "Kāore e taea te pānui i ngā raraunga o te puka.",
+        "submitFailed": "I rahua te tuku.",
+        "networkError": "Hapa whatunga. Me whakamātau anō."
     },
     "popUps": {
         "title": "Tukuna he urupare",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mi = {
         "phone": "Waea",
         "company": "Kamupene",
         "message": "Karere",
-        "send": "Tukuna"
+        "send": "Tukuna",
+    "selectPlaceholder": "Kōwhiria",
+    "fileUploadAriaLabel": "Kōwhiria, whakataka rānei ngā kōnae hei tukuatu",
+    "fileUploadTitle": "Pāwhiria hei kōwhiri kōnae, tōia mai rānei ki konei",
+    "fileUploadSubtitle": "E tautokona ana te tukuatu kōnae",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Katia Ngā Mea Katoa",

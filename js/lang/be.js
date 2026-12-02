@@ -6,7 +6,10 @@ window.hwaqLangFiles.be = {
         "sidebarObjectRequired": "Калі ласка, прадстаўце аб'ект, напрыклад {icon: html}.",
         "html2canvasMissing": "Патрабуецца html2canvas. Націсніце OK, каб адкрыць старонку запампоўкі.",
         "componentPreparing": "Кампанент рыхтуецца.",
-        "close": "Закрыць"
+        "close": "Закрыць",
+        "formDataError": "Не ўдалося прачытаць даныя формы.",
+        "submitFailed": "Адпраўка не ўдалася.",
+        "networkError": "Памылка сеткі. Паспрабуйце яшчэ раз."
     },
     "popUps": {
         "title": "Адправіць водгук",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.be = {
         "phone": "Тэлефон",
         "company": "Кампанія",
         "message": "Паведамленне",
-        "send": "Адправіць"
+        "send": "Адправіць",
+    "selectPlaceholder": "Выберыце",
+    "fileUploadAriaLabel": "Выберыце файлы або перацягніце іх сюды для загрузкі",
+    "fileUploadTitle": "Націсніце, каб выбраць файл, або перацягніце яго сюды",
+    "fileUploadSubtitle": "Загрузка файлаў падтрымліваецца",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Закрыць усё",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.km = {
         "sidebarObjectRequired": "សូមផ្តល់វត្ថុមួយ ឧទាហរណ៍ {icon: html}។",
         "html2canvasMissing": "តម្រូវឱ្យមាន html2canvas។ ចុច OK ដើម្បីបើកទំព័រទាញយក។",
         "componentPreparing": "សមាសធាតុកំពុងត្រូវបានរៀបចំ។",
-        "close": "បិទ"
+        "close": "បិទ",
+        "formDataError": "មិនអាចអានទិន្នន័យទម្រង់បានទេ។",
+        "submitFailed": "ការដាក់ស្នើបានបរាជ័យ។",
+        "networkError": "កំហុសបណ្តាញ។ សូមព្យាយាមម្តងទៀត។"
     },
     "popUps": {
         "title": "ដាក់ស្នើមតិ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.km = {
         "phone": "ទូរស័ព្ទ",
         "company": "ក្រុមហ៊ុន",
         "message": "សារ",
-        "send": "ផ្ញើ"
+        "send": "ផ្ញើ",
+    "selectPlaceholder": "សូមជ្រើសរើស",
+    "fileUploadAriaLabel": "ជ្រើសរើស ឬទម្លាក់ឯកសារនៅទីនេះដើម្បីផ្ទុកឡើង",
+    "fileUploadTitle": "ចុចដើម្បីជ្រើសរើសឯកសារ ឬអូសវាមកទីនេះ",
+    "fileUploadSubtitle": "គាំទ្រការផ្ទុកឯកសារឡើង",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "បិទទាំងអស់",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.my = {
         "sidebarObjectRequired": "ကျေးဇူးပြု၍ အရာဝတ္ထုတစ်ခုပေးပါ၊ ဥပမာ {icon: html}။",
         "html2canvasMissing": "html2canvas လိုအပ်ပါသည်။ ဒေါင်းလုဒ်စာမျက်နှာကိုဖွင့်ရန် OK ကိုနှိပ်ပါ။",
         "componentPreparing": "အစိတ်အပိုင်း အဆင်သင့်ဖြစ်နေပါပြီ။",
-        "close": "ပိတ်ပါ"
+        "close": "ပိတ်ပါ",
+        "formDataError": "ဖောင်ဒေတာကို မဖတ်နိုင်ပါ။",
+        "submitFailed": "တင်သွင်းမှု မအောင်မြင်ပါ။",
+        "networkError": "ကွန်ရက် အမှားအယွင်း။ ထပ်စမ်းကြည့်ပါ။"
     },
     "popUps": {
         "title": "တုံ့ပြန်ချက် တင်သွင်းပါ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.my = {
         "phone": "ဖုန်း",
         "company": "ကုမ္ပဏီ",
         "message": "မက်ဆေ့ချ်",
-        "send": "ပို့မည်"
+        "send": "ပို့မည်",
+    "selectPlaceholder": "ကျေးဇူးပြု၍ ရွေးချယ်ပါ",
+    "fileUploadAriaLabel": "တင်ရန် ဖိုင်များကို ရွေးချယ်ပါ သို့မဟုတ် ဤနေရာတွင် ချထားပါ",
+    "fileUploadTitle": "ဖိုင်ရွေးရန် နှိပ်ပါ သို့မဟုတ် ဤနေရာသို့ ဆွဲယူပါ",
+    "fileUploadSubtitle": "ဖိုင်တင်ခြင်းကို ပံ့ပိုးသည်",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "အားလုံးပိတ်ပါ",

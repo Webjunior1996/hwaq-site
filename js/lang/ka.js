@@ -6,7 +6,10 @@ window.hwaqLangFiles.ka = {
         "sidebarObjectRequired": "გთხოვთ, მიუთითოთ ობიექტი, მაგალითად {icon: html}.",
         "html2canvasMissing": "საჭიროა html2canvas. ჩამოტვირთვის გვერდის გასახსნელად დააჭირეთ OK-ს.",
         "componentPreparing": "კომპონენტი მზადდება.",
-        "close": "დახურვა"
+        "close": "დახურვა",
+        "formDataError": "ფორმის მონაცემების წაკითხვა ვერ მოხერხდა.",
+        "submitFailed": "გაგზავნა ვერ მოხერხდა.",
+        "networkError": "ქსელის შეცდომა. გთხოვთ, სცადოთ ხელახლა."
     },
     "popUps": {
         "title": "გამოხმაურების გაგზავნა",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ka = {
         "phone": "ტელეფონი",
         "company": "კომპანია",
         "message": "შეტყობინება",
-        "send": "გაგზავნა"
+        "send": "გაგზავნა",
+    "selectPlaceholder": "აირჩიეთ",
+    "fileUploadAriaLabel": "აირჩიეთ ან აქ გადმოიტანეთ ფაილები ასატვირთად",
+    "fileUploadTitle": "დააწკაპუნეთ ფაილის ასარჩევად ან აქ გადმოიტანეთ",
+    "fileUploadSubtitle": "ფაილების ატვირთვა მხარდაჭერილია",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ყველას დახურვა",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.fil = {
         "sidebarObjectRequired": "Mangyaring magbigay ng isang bagay, halimbawa {icon: html}.",
         "html2canvasMissing": "Kailangan ang html2canvas. I-click ang OK upang buksan ang pahina ng pag-download.",
         "componentPreparing": "Inihahanda ang component.",
-        "close": "Isara"
+        "close": "Isara",
+        "formDataError": "Hindi mabasa ang data ng form.",
+        "submitFailed": "Nabigo ang pagsusumite.",
+        "networkError": "Error sa network. Pakisubukang muli."
     },
     "popUps": {
         "title": "Magsumite ng feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.fil = {
         "phone": "Telepono",
         "company": "Kumpanya",
         "message": "Mensahe",
-        "send": "Ipadala"
+        "send": "Ipadala",
+    "selectPlaceholder": "Pumili",
+    "fileUploadAriaLabel": "Pumili o i-drop ang mga file para i-upload",
+    "fileUploadTitle": "I-click para pumili ng file o i-drag ito dito",
+    "fileUploadSubtitle": "Sinusuportahan ang pag-upload ng file",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Isara Lahat",

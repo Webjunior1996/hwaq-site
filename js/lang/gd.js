@@ -6,7 +6,10 @@ window.hwaqLangFiles.gd = {
         "sidebarObjectRequired": "Feuch an toir thu seachad nì, mar eisimpleir {icon: html}.",
         "html2canvasMissing": "Tha html2canvas a dhìth. Cliog air OK gus an duilleag luchdachadh a-nuas fhosgladh.",
         "componentPreparing": "Tha an co-phàirt ga ullachadh.",
-        "close": "Dùin"
+        "close": "Dùin",
+        "formDataError": "Chan urrainn dhuinn dàta na foirme a leughadh.",
+        "submitFailed": "Dh'fhàillig an cur a-steach.",
+        "networkError": "Mearachd lìonra. Feuch a-rithist."
     },
     "popUps": {
         "title": "Cuir fios air ais",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.gd = {
         "phone": "Fòn",
         "company": "Companaidh",
         "message": "Teachdaireachd",
-        "send": "Cuir"
+        "send": "Cuir",
+    "selectPlaceholder": "Tagh",
+    "fileUploadAriaLabel": "Tagh no leig faidhlichean an seo airson an luchdachadh suas",
+    "fileUploadTitle": "Briog gus faidhle a thaghadh no slaod e an seo",
+    "fileUploadSubtitle": "Tha luchdachadh suas fhaidhlichean a’ faighinn taic",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Dùin na h-uile",

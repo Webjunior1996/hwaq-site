@@ -6,7 +6,10 @@ window.hwaqLangFiles.uk = {
         "sidebarObjectRequired": "Будь ласка, надайте об'єкт, наприклад {icon: html}.",
         "html2canvasMissing": "Потрібен html2canvas. Натисніть OK, щоб відкрити сторінку завантаження.",
         "componentPreparing": "Компонент готується.",
-        "close": "Закрити"
+        "close": "Закрити",
+        "formDataError": "Не вдалося прочитати дані форми.",
+        "submitFailed": "Не вдалося надіслати.",
+        "networkError": "Помилка мережі. Спробуйте ще раз."
     },
     "popUps": {
         "title": "Надіслати відгук",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.uk = {
         "phone": "Телефон",
         "company": "Компанія",
         "message": "Повідомлення",
-        "send": "Надіслати"
+        "send": "Надіслати",
+    "selectPlaceholder": "Виберіть",
+    "fileUploadAriaLabel": "Виберіть файли або перетягніть їх сюди для завантаження",
+    "fileUploadTitle": "Натисніть, щоб вибрати файл, або перетягніть його сюди",
+    "fileUploadSubtitle": "Підтримується завантаження файлів",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Закрити все",

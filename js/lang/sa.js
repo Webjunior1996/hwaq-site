@@ -6,7 +6,10 @@ window.hwaqLangFiles.sa = {
         "sidebarObjectRequired": "يرجى تقديم كائن، على سبيل المثال {icon: html}.",
         "html2canvasMissing": "مطلوب html2canvas. انقر فوق موافق لفتح صفحة التنزيل.",
         "componentPreparing": "المكوّن قيد التجهيز.",
-        "close": "إغلاق"
+        "close": "إغلاق",
+        "formDataError": "تعذر قراءة بيانات النموذج.",
+        "submitFailed": "فشل الإرسال.",
+        "networkError": "خطأ في الشبكة. يرجى المحاولة مرة أخرى."
     },
     "popUps": {
         "title": "إرسال تعليق",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sa = {
         "phone": "الهاتف",
         "company": "الشركة",
         "message": "الرسالة",
-        "send": "إرسال"
+        "send": "إرسال",
+    "selectPlaceholder": "कृपया चुनें",
+    "fileUploadAriaLabel": "अपलोड करने के लिए फ़ाइलें चुनें या यहाँ छोड़ें",
+    "fileUploadTitle": "फ़ाइल चुनने के लिए क्लिक करें या उसे यहाँ खींचें",
+    "fileUploadSubtitle": "फ़ाइल अपलोड समर्थित है",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "إغلاق الكل",

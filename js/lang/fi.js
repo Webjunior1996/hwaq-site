@@ -6,7 +6,10 @@ window.hwaqLangFiles.fi = {
         "sidebarObjectRequired": "Anna objekti, esimerkiksi {icon: html}.",
         "html2canvasMissing": "html2canvas vaaditaan. Avaa lataussivu napsauttamalla OK.",
         "componentPreparing": "Osaa valmistellaan.",
-        "close": "Sulje"
+        "close": "Sulje",
+        "formDataError": "Lomakkeen tietoja ei voi lukea.",
+        "submitFailed": "Lähetys epäonnistui.",
+        "networkError": "Verkkovirhe. Yritä uudelleen."
     },
     "popUps": {
         "title": "Lähetä palaute",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.fi = {
         "phone": "Puhelin",
         "company": "Yritys",
         "message": "Viesti",
-        "send": "Lähetä"
+        "send": "Lähetä",
+    "selectPlaceholder": "Valitse",
+    "fileUploadAriaLabel": "Valitse tai pudota tiedostot ladattaviksi",
+    "fileUploadTitle": "Napsauta valitaksesi tiedoston tai vedä se tähän",
+    "fileUploadSubtitle": "Tiedostojen latausta tuetaan",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Sulje kaikki",

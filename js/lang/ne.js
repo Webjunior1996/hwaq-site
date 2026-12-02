@@ -6,7 +6,10 @@ window.hwaqLangFiles.ne = {
         "sidebarObjectRequired": "कृपया एउटा वस्तु प्रदान गर्नुहोस्, उदाहरणका लागि {icon: html}।",
         "html2canvasMissing": "html2canvas आवश्यक छ। डाउनलोड पृष्ठ खोल्न OK क्लिक गर्नुहोस्।",
         "componentPreparing": "कम्पोनेन्ट तयार हुँदैछ।",
-        "close": "बन्द गर्नुहोस्"
+        "close": "बन्द गर्नुहोस्",
+        "formDataError": "फारम डेटा पढ्न सकिएन।",
+        "submitFailed": "पेस गर्न असफल भयो।",
+        "networkError": "नेटवर्क त्रुटि। कृपया फेरि प्रयास गर्नुहोस्।"
     },
     "popUps": {
         "title": "प्रतिक्रिया पेश गर्नुहोस्",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ne = {
         "phone": "फोन",
         "company": "कम्पनी",
         "message": "सन्देश",
-        "send": "पठाउनुहोस्"
+        "send": "पठाउनुहोस्",
+    "selectPlaceholder": "कृपया चयन गर्नुहोस्",
+    "fileUploadAriaLabel": "अपलोड गर्न फाइलहरू चयन गर्नुहोस् वा यहाँ छोड्नुहोस्",
+    "fileUploadTitle": "फाइल चयन गर्न क्लिक गर्नुहोस् वा यहाँ तान्नुहोस्",
+    "fileUploadSubtitle": "फाइल अपलोड समर्थित छ",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "सबै बन्द गर्नुहोस्",

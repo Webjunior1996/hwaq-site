@@ -6,7 +6,10 @@ window.hwaqLangFiles.co = {
         "sidebarObjectRequired": "Per piacè, furnite un oggettu, per esempiu {icon: html}.",
         "html2canvasMissing": "html2canvas hè necessariu. Cliccate OK per apre a pagina di scaricamentu.",
         "componentPreparing": "U cumpunente si prepara.",
-        "close": "Chjude"
+        "close": "Chjude",
+        "formDataError": "Ùn si pò legge i dati di u furmulariu.",
+        "submitFailed": "L'inviu hè fallutu.",
+        "networkError": "Errore di rete. Pruvate torna."
     },
     "popUps": {
         "title": "Mandate un cumentu",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.co = {
         "phone": "Telefonu",
         "company": "Impresa",
         "message": "Messaghju",
-        "send": "Mandate"
+        "send": "Mandate",
+    "selectPlaceholder": "Selezziunate",
+    "fileUploadAriaLabel": "Sceglite o trascinate i fugliali quì per caricalli",
+    "fileUploadTitle": "Cliccate per sceglie un fugliale o trascinallu quì",
+    "fileUploadSubtitle": "U caricamentu di i fugliali hè supportatu",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Chjude tuttu",

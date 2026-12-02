@@ -6,7 +6,10 @@ window.hwaqLangFiles.mn = {
         "sidebarObjectRequired": "Объект өгнө үү, жишээ нь {icon: html}.",
         "html2canvasMissing": "html2canvas шаардлагатай. Татаж авах хуудсыг нээх бол OK дарна уу.",
         "componentPreparing": "Бүрэлдэхүүн хэсэг бэлтгэгдэж байна.",
-        "close": "Хаах"
+        "close": "Хаах",
+        "formDataError": "Маягтын өгөгдлийг уншиж чадсангүй.",
+        "submitFailed": "Илгээх амжилтгүй боллоо.",
+        "networkError": "Сүлжээний алдаа. Дахин оролдоно уу."
     },
     "popUps": {
         "title": "Санал хүсэлт илгээх",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mn = {
         "phone": "Утас",
         "company": "Компани",
         "message": "Зурвас",
-        "send": "Илгээх"
+        "send": "Илгээх",
+    "selectPlaceholder": "Сонгоно уу",
+    "fileUploadAriaLabel": "Байршуулах файлаа сонгох эсвэл энд чирж тавина уу",
+    "fileUploadTitle": "Файл сонгохын тулд дарж эсвэл энд чирнэ үү",
+    "fileUploadSubtitle": "Файл байршуулахыг дэмждэг",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Бүгдийг хаах",

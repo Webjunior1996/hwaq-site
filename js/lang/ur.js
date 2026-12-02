@@ -6,7 +6,10 @@ window.hwaqLangFiles.ur = {
         "sidebarObjectRequired": "براہ کرم ایک شے فراہم کریں، مثال کے طور پر {icon: html}۔",
         "html2canvasMissing": "html2canvas درکار ہے۔ ڈاؤن لوڈ صفحہ کھولنے کے لیے OK پر کلک کریں۔",
         "componentPreparing": "جزو تیار ہو رہا ہے۔",
-        "close": "بند کریں"
+        "close": "بند کریں",
+        "formDataError": "فارم کا ڈیٹا پڑھا نہیں جا سکا۔",
+        "submitFailed": "جمع کرانا ناکام ہو گیا۔",
+        "networkError": "نیٹ ورک کی خرابی۔ براہ کرم دوبارہ کوشش کریں۔"
     },
     "popUps": {
         "title": "رائے جمع کروائیں",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ur = {
         "phone": "فون",
         "company": "کمپنی",
         "message": "پیغام",
-        "send": "بھیجیں"
+        "send": "بھیجیں",
+    "selectPlaceholder": "براہ کرم منتخب کریں",
+    "fileUploadAriaLabel": "اپ لوڈ کرنے کے لیے فائلیں منتخب کریں یا یہاں چھوڑیں",
+    "fileUploadTitle": "فائل منتخب کرنے کے لیے کلک کریں یا اسے یہاں کھینچیں",
+    "fileUploadSubtitle": "فائل اپ لوڈ معاونت یافتہ ہے",
+    "fileNameSeparator": "، "
     },
     "shoppingCart": {
         "close": "سب بند کریں",

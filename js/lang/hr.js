@@ -6,7 +6,10 @@ window.hwaqLangFiles.hr = {
         "sidebarObjectRequired": "Molimo navedite objekt, npr. {icon: html}.",
         "html2canvasMissing": "Potreban je html2canvas. Kliknite OK za otvaranje stranice za preuzimanje.",
         "componentPreparing": "Komponenta se priprema.",
-        "close": "Zatvori"
+        "close": "Zatvori",
+        "formDataError": "Nije moguće pročitati podatke obrasca.",
+        "submitFailed": "Slanje nije uspjelo.",
+        "networkError": "Mrežna greška. Pokušajte ponovno."
     },
     "popUps": {
         "title": "Pošalji povratne informacije",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.hr = {
         "phone": "Telefon",
         "company": "Tvrtka",
         "message": "Poruka",
-        "send": "Pošalji"
+        "send": "Pošalji",
+    "selectPlaceholder": "Odaberite",
+    "fileUploadAriaLabel": "Odaberite ili povucite datoteke za prijenos",
+    "fileUploadTitle": "Kliknite za odabir datoteke ili je povucite ovdje",
+    "fileUploadSubtitle": "Prijenos datoteka je podržan",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Zatvori sve",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.sk = {
         "sidebarObjectRequired": "Zadajte objekt, napríklad {icon: html}.",
         "html2canvasMissing": "Vyžaduje sa html2canvas. Kliknutím na OK otvoríte stránku na stiahnutie.",
         "componentPreparing": "Komponent sa pripravuje.",
-        "close": "Zavrieť"
+        "close": "Zavrieť",
+        "formDataError": "Údaje formulára sa nepodarilo načítať.",
+        "submitFailed": "Odoslanie zlyhalo.",
+        "networkError": "Chyba siete. Skúste to znova."
     },
     "popUps": {
         "title": "Odoslať spätnú väzbu",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sk = {
         "phone": "Telefón",
         "company": "Spoločnosť",
         "message": "Správa",
-        "send": "Odoslať"
+        "send": "Odoslať",
+    "selectPlaceholder": "Vyberte",
+    "fileUploadAriaLabel": "Vyberte súbory alebo ich sem presuňte na nahranie",
+    "fileUploadTitle": "Kliknutím vyberte súbor alebo ho sem presuňte",
+    "fileUploadSubtitle": "Nahrávanie súborov je podporované",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Zavrieť všetko",

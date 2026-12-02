@@ -6,7 +6,10 @@ window.hwaqLangFiles.tr = {
         "sidebarObjectRequired": "Lütfen bir nesne sağlayın, örneğin {icon: html}.",
         "html2canvasMissing": "html2canvas gereklidir. İndirme sayfasını açmak için Tamam'a tıklayın.",
         "componentPreparing": "Bileşen hazırlanıyor.",
-        "close": "Kapat"
+        "close": "Kapat",
+        "formDataError": "Form verileri okunamadı.",
+        "submitFailed": "Gönderim başarısız oldu.",
+        "networkError": "Ağ hatası. Lütfen tekrar deneyin."
     },
     "popUps": {
         "title": "Geri bildirim gönder",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.tr = {
         "phone": "Telefon",
         "company": "Şirket",
         "message": "Mesaj",
-        "send": "Gönder"
+        "send": "Gönder",
+    "selectPlaceholder": "Seçin",
+    "fileUploadAriaLabel": "Yüklenecek dosyaları seçin veya buraya sürükleyin",
+    "fileUploadTitle": "Dosya seçmek için tıklayın veya dosyayı buraya sürükleyin",
+    "fileUploadSubtitle": "Dosya yükleme desteklenir",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tümünü Kapat",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.af = {
         "sidebarObjectRequired": "Verskaf asseblief 'n objek, byvoorbeeld {icon: html}.",
         "html2canvasMissing": "html2canvas word vereis. Klik OK om die aflaaibladsy te open.",
         "componentPreparing": "Komponent word gereed gemaak.",
-        "close": "Maak toe"
+        "close": "Maak toe",
+        "formDataError": "Kan nie vormdata lees nie.",
+        "submitFailed": "Indiening het misluk.",
+        "networkError": "Netwerkfout. Probeer asseblief weer."
     },
     "popUps": {
         "title": "Stuur terugvoer",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.af = {
         "phone": "Foon",
         "company": "Maatskappy",
         "message": "Boodskap",
-        "send": "Stuur"
+        "send": "Stuur",
+    "selectPlaceholder": "Kies asseblief",
+    "fileUploadAriaLabel": "Kies of laat lêers hier val om op te laai",
+    "fileUploadTitle": "Klik om ’n lêer te kies of sleep dit hierheen",
+    "fileUploadSubtitle": "Lêeroplaai word ondersteun",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Maak alles toe",

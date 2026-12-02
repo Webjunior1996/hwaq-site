@@ -6,7 +6,10 @@ window.hwaqLangFiles.yi = {
         "sidebarObjectRequired": "ביטע צושטעלן אַן אביעקט, למשל {icon: html}.",
         "html2canvasMissing": "html2canvas איז פארלאנגט. דריקט OK צו עפענען דעם אראפלאדן בלאט.",
         "componentPreparing": "דער קאָמפּאָנענט גרייט זיך.",
-        "close": "נעבן"
+        "close": "נעבן",
+        "formDataError": "נישט מעגלעך צו לייענען די פאָרם דאַטן.",
+        "submitFailed": "שיקן איז דורכגעפֿאַלן.",
+        "networkError": "נעצווערק פֿעלער. ביטע פּרובירט נאָכאַמאָל."
     },
     "popUps": {
         "title": "שיקן באַמערקונגען",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.yi = {
         "phone": "טעלעפאָן",
         "company": "פירמע",
         "message": "מעלדונג",
-        "send": "שיקן"
+        "send": "שיקן",
+    "selectPlaceholder": "ביטע אויסקלייבן",
+    "fileUploadAriaLabel": "קלייַבט אויס אָדער שלעפּט טעקעס אַהער צו צופֿעלאָדן",
+    "fileUploadTitle": "דריקט צו קלייַבן אַ טעקע אָדער שלעפּט זי אַהער",
+    "fileUploadSubtitle": "טעקע־צופֿעלאָדן ווערט געשטיצט",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "נעבן אַלץ",

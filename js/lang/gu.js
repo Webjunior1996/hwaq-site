@@ -6,7 +6,10 @@ window.hwaqLangFiles.gu = {
         "sidebarObjectRequired": "કૃપા કરીને એક ઑબ્જેક્ટ પ્રદાન કરો, દાખલા તરીકે {icon: html}.",
         "html2canvasMissing": "html2canvas જરૂરી છે. ડાઉનલોડ પેજ ખોલવા OK પર ક્લિક કરો.",
         "componentPreparing": "કમ્પોનન્ટ તૈયાર થઈ રહ્યું છે.",
-        "close": "બંધ"
+        "close": "બંધ",
+        "formDataError": "ફોર્મ ડેટા વાંચી શકાયો નથી.",
+        "submitFailed": "સબમિટ કરવામાં નિષ્ફળ.",
+        "networkError": "નેટવર્ક ભૂલ. ફરી પ્રયાસ કરો."
     },
     "popUps": {
         "title": "પ્રતિસાદ સબમિટ કરો",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.gu = {
         "phone": "ફોન",
         "company": "કંપની",
         "message": "સંદેશ",
-        "send": "મોકલો"
+        "send": "મોકલો",
+    "selectPlaceholder": "કૃપા કરીને પસંદ કરો",
+    "fileUploadAriaLabel": "અપલોડ કરવા માટે ફાઇલો પસંદ કરો અથવા અહીં છોડો",
+    "fileUploadTitle": "ફાઇલ પસંદ કરવા ક્લિક કરો અથવા તેને અહીં ખેંચો",
+    "fileUploadSubtitle": "ફાઇલ અપલોડ સપોર્ટેડ છે",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "બધું બંધ કરો",

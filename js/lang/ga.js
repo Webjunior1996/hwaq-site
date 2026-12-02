@@ -6,7 +6,10 @@ window.hwaqLangFiles.ga = {
         "sidebarObjectRequired": "Soláthraigh réad, mar shampla {icon: html}, le do thoil.",
         "html2canvasMissing": "Teastaíonn html2canvas. Cliceáil OK chun an leathanach íoslódála a oscailt.",
         "componentPreparing": "Tá an chomhpháirt á hullmhú.",
-        "close": "Dún"
+        "close": "Dún",
+        "formDataError": "Ní féidir sonraí na foirme a léamh.",
+        "submitFailed": "Theip ar an aighneacht.",
+        "networkError": "Earráid líonra. Bain triail eile as."
     },
     "popUps": {
         "title": "Seol aiseolas",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ga = {
         "phone": "Fón",
         "company": "Cuideachta",
         "message": "Teachtaireacht",
-        "send": "Seol"
+        "send": "Seol",
+    "selectPlaceholder": "Roghnaigh",
+    "fileUploadAriaLabel": "Roghnaigh nó scaoil comhaid le huaslódáil",
+    "fileUploadTitle": "Cliceáil chun comhad a roghnú nó tarraing anseo é",
+    "fileUploadSubtitle": "Tacaítear le huaslódáil comhad",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Dún go léir",

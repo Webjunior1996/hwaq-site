@@ -6,7 +6,10 @@ window.hwaqLangFiles.mr = {
         "sidebarObjectRequired": "कृपया एक ऑब्जेक्ट प्रदान करा, उदाहरणार्थ {icon: html}.",
         "html2canvasMissing": "html2canvas आवश्यक आहे. डाउनलोड पृष्ठ उघडण्यासाठी OK क्लिक करा.",
         "componentPreparing": "घटक तयार होत आहे.",
-        "close": "बंद करा"
+        "close": "बंद करा",
+        "formDataError": "फॉर्म डेटा वाचता आला नाही.",
+        "submitFailed": "सबमिट अयशस्वी झाले.",
+        "networkError": "नेटवर्क त्रुटी. कृपया पुन्हा प्रयत्न करा."
     },
     "popUps": {
         "title": "अभिप्राय सबमिट करा",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mr = {
         "phone": "फोन",
         "company": "कंपनी",
         "message": "संदेश",
-        "send": "पाठवा"
+        "send": "पाठवा",
+    "selectPlaceholder": "कृपया निवडा",
+    "fileUploadAriaLabel": "अपलोड करण्यासाठी फाइल निवडा किंवा येथे सोडा",
+    "fileUploadTitle": "फाइल निवडण्यासाठी क्लिक करा किंवा ती येथे ओढा",
+    "fileUploadSubtitle": "फाइल अपलोड समर्थित आहे",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "सर्व बंद करा",

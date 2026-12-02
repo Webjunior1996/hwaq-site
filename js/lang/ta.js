@@ -6,7 +6,10 @@ window.hwaqLangFiles.ta = {
         "sidebarObjectRequired": "ஒரு பொருளை வழங்கவும், எடுத்துக்காட்டாக {icon: html}.",
         "html2canvasMissing": "html2canvas தேவை. பதிவிறக்கப் பக்கத்தைத் திறக்க சரி என்பதைக் கிளிக் செய்யவும்.",
         "componentPreparing": "கூறு தயாராகிறது.",
-        "close": "மூடு"
+        "close": "மூடு",
+        "formDataError": "படிவத் தரவைப் படிக்க முடியவில்லை.",
+        "submitFailed": "சமர்ப்பிப்பு தோல்வியடைந்தது.",
+        "networkError": "நெட்வொர்க் பிழை. மீண்டும் முயற்சிக்கவும்."
     },
     "popUps": {
         "title": "கருத்து சமர்ப்பிக்கவும்",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ta = {
         "phone": "தொலைபேசி",
         "company": "நிறுவனம்",
         "message": "செய்தி",
-        "send": "அனுப்பு"
+        "send": "அனுப்பு",
+    "selectPlaceholder": "தேர்ந்தெடுக்கவும்",
+    "fileUploadAriaLabel": "பதிவேற்ற கோப்புகளைத் தேர்ந்தெடுக்கவும் அல்லது இங்கே விடவும்",
+    "fileUploadTitle": "கோப்பைத் தேர்ந்தெடுக்க கிளிக் செய்யவும் அல்லது இங்கே இழுக்கவும்",
+    "fileUploadSubtitle": "கோப்பு பதிவேற்றம் ஆதரிக்கப்படுகிறது",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "அனைத்தையும் மூடு",

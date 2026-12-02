@@ -6,7 +6,10 @@ window.hwaqLangFiles.mt = {
         "sidebarObjectRequired": "Jekk jogħġbok ipprovdi oġġett, pereżempju {icon: html}.",
         "html2canvasMissing": "Jinħtieġ html2canvas. Ikklikkja OK biex tiftaħ il-paġna tat-tniżżil.",
         "componentPreparing": "Il-komponent qed jitħejja.",
-        "close": "Agħlaq"
+        "close": "Agħlaq",
+        "formDataError": "Ma nistax naqra d-dejta tal-formola.",
+        "submitFailed": "Is-sottomissjoni falliet.",
+        "networkError": "Żball tan-netwerk. Jekk jogħġbok erġa' pprova."
     },
     "popUps": {
         "title": "Ibgħat feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mt = {
         "phone": "Telefon",
         "company": "Kumpanija",
         "message": "Messaġġ",
-        "send": "Ibgħat"
+        "send": "Ibgħat",
+    "selectPlaceholder": "Agħżel",
+    "fileUploadAriaLabel": "Agħżel jew waqqa’ fajls hawn biex ittellagħhom",
+    "fileUploadTitle": "Ikklikkja biex tagħżel fajl jew ikaxkru hawn",
+    "fileUploadSubtitle": "It-tlugħ tal-fajls huwa appoġġjat",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Agħlaq Kollha",

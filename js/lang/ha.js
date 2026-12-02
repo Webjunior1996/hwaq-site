@@ -6,7 +6,10 @@ window.hwaqLangFiles.ha = {
         "sidebarObjectRequired": "Da fatan za a samar da abu, misali {icon: html}.",
         "html2canvasMissing": "Ana buƙatar html2canvas. Danna OK don buɗe shafin saukewa.",
         "componentPreparing": "Ana shirya ɓangaren.",
-        "close": "Rufe"
+        "close": "Rufe",
+        "formDataError": "Ba a iya karanta bayanan fom ɗin.",
+        "submitFailed": "Sallacewa ta kasa.",
+        "networkError": "Kuskuren cibiyar sadarwa. Don Allah sake gwadawa."
     },
     "popUps": {
         "title": "Aika ra'ayi",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ha = {
         "phone": "Waya",
         "company": "Kamfani",
         "message": "Saƙo",
-        "send": "Aika"
+        "send": "Aika",
+    "selectPlaceholder": "Da fatan zaɓa",
+    "fileUploadAriaLabel": "Zaɓi ko jefar da fayiloli a nan don lodawa",
+    "fileUploadTitle": "Danna don zaɓar fayil ko ja shi nan",
+    "fileUploadSubtitle": "Ana tallafawa loda fayil",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Rufe duka",

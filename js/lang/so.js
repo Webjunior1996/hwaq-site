@@ -6,7 +6,10 @@ window.hwaqLangFiles.so = {
         "sidebarObjectRequired": "Fadlan bixi shay, tusaale ahaan {icon: html}.",
         "html2canvasMissing": "html2canvas ayaa loo baahan yahay. Guji OK si aad u furto bogga soo dejinta.",
         "componentPreparing": "Qaybta ayaa diyaaraysanaysa.",
-        "close": "Xir"
+        "close": "Xir",
+        "formDataError": "Lama akhriyi karo xogta foomka.",
+        "submitFailed": "Gudbinta waa fashilantay.",
+        "networkError": "Khalad shabakad. Fadlan isku day mar kale."
     },
     "popUps": {
         "title": "Soo gudbi jawaab celin",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.so = {
         "phone": "Taleefan",
         "company": "Shirkad",
         "message": "Fariin",
-        "send": "Dir"
+        "send": "Dir",
+    "selectPlaceholder": "Fadlan dooro",
+    "fileUploadAriaLabel": "Dooro ama halkan ku rid faylasha si aad u geliso",
+    "fileUploadTitle": "Guji si aad u doorato fayl ama halkan u jiid",
+    "fileUploadSubtitle": "Gelinta faylasha waa la taageeraa",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Dhammaan Xir",

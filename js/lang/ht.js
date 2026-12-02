@@ -6,7 +6,10 @@ window.hwaqLangFiles.ht = {
         "sidebarObjectRequired": "Tanpri bay yon objè, pou egzanp {icon: html}.",
         "html2canvasMissing": "html2canvas nesesè. Klike sou OK pou louvri paj telechajman an.",
         "componentPreparing": "Konpozan an ap prepare.",
-        "close": "Fèmen"
+        "close": "Fèmen",
+        "formDataError": "Pa ka li done fòm nan.",
+        "submitFailed": "Soumisyon an echwe.",
+        "networkError": "Erè rezo. Tanpri eseye ankò."
     },
     "popUps": {
         "title": "Voye opinyon",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ht = {
         "phone": "Telefòn",
         "company": "Konpayi",
         "message": "Mesaj",
-        "send": "Voye"
+        "send": "Voye",
+    "selectPlaceholder": "Tanpri chwazi",
+    "fileUploadAriaLabel": "Chwazi oswa lage fichye yo isit la pou telechaje",
+    "fileUploadTitle": "Klike pou chwazi yon fichye oswa trennen li isit la",
+    "fileUploadSubtitle": "Telechajman fichye sipòte",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Fèmen tout",

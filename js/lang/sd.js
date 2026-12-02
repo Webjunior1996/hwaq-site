@@ -6,7 +6,10 @@ window.hwaqLangFiles.sd = {
         "sidebarObjectRequired": "مهررباني ڪري هڪ شئي فراهم ڪريو، مثال طور {icon: html}.",
         "html2canvasMissing": "html2canvas گهربل آهي. ڊائونلوڊ صفحو کولڻ لاءِ OK تي ڪلڪ ڪريو.",
         "componentPreparing": "جزو تيار ٿي رهيو آهي.",
-        "close": "بند ڪريو"
+        "close": "بند ڪريو",
+        "formDataError": "فارم ڊيٽا پڙهي نٿي سگهجي.",
+        "submitFailed": "جمع ڪرائڻ ناڪام ٿيو.",
+        "networkError": "نيٽ ورڪ ڏوهه. مهرباني ڪري ٻيهر ڪوشش ڪريو."
     },
     "popUps": {
         "title": "راءِ موڪليو",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sd = {
         "phone": "فون",
         "company": "ڪمپني",
         "message": "پيغام",
-        "send": "موڪليو"
+        "send": "موڪليو",
+    "selectPlaceholder": "مهرباني ڪري چونڊيو",
+    "fileUploadAriaLabel": "اپلوڊ ڪرڻ لاءِ فائلون چونڊيو يا هتي ڇڏيو",
+    "fileUploadTitle": "فائل چونڊڻ لاءِ ڪلڪ ڪريو يا هتي ڇڪيو",
+    "fileUploadSubtitle": "فائل اپلوڊ جي سهولت موجود آهي",
+    "fileNameSeparator": "، "
     },
     "shoppingCart": {
         "close": "سڀ بند ڪريو",

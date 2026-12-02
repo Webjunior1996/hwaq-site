@@ -6,7 +6,10 @@ window.hwaqLangFiles.az = {
         "sidebarObjectRequired": "Zəhmət olmasa obyekt təqdim edin, məsələn {icon: html}.",
         "html2canvasMissing": "html2canvas tələb olunur. Yükləmə səhifəsini açmaq üçün OK düyməsini basın.",
         "componentPreparing": "Komponent hazırlanır.",
-        "close": "Bağla"
+        "close": "Bağla",
+        "formDataError": "Form məlumatlarını oxumaq mümkün deyil.",
+        "submitFailed": "Göndərmə uğursuz oldu.",
+        "networkError": "Şəbəkə xətası. Zəhmət olmasa yenidən cəhd edin."
     },
     "popUps": {
         "title": "Rəy göndər",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.az = {
         "phone": "Telefon",
         "company": "Şirkət",
         "message": "Mesaj",
-        "send": "Göndər"
+        "send": "Göndər",
+    "selectPlaceholder": "Seçin",
+    "fileUploadAriaLabel": "Yükləmək üçün faylları seçin və ya bura atın",
+    "fileUploadTitle": "Fayl seçmək üçün klikləyin və ya onu bura sürükləyin",
+    "fileUploadSubtitle": "Fayl yükləmə dəstəklənir",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Hamısını bağla",

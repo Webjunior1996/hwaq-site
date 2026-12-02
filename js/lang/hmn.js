@@ -6,7 +6,10 @@ window.hwaqLangFiles.hmn = {
         "sidebarObjectRequired": "Thov muab ib yam khoom, piv txwv {icon: html}.",
         "html2canvasMissing": "Xav tau html2canvas. Nyem OK kom qhib nplooj ntawv rub tawm.",
         "componentPreparing": "Cov khoom tab tom npaj.",
-        "close": "Kaw"
+        "close": "Kaw",
+        "formDataError": "Tsis tuaj yeem nyeem daim ntawv cov ntaub ntawv.",
+        "submitFailed": "Kev xa tsis tau.",
+        "networkError": "Network yuam kev. Thov rov sim dua."
     },
     "popUps": {
         "title": "Xa kev tawm tswv yim",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.hmn = {
         "phone": "Xov tooj",
         "company": "Tuam txhab",
         "message": "Cov lus",
-        "send": "Xa"
+        "send": "Xa",
+    "selectPlaceholder": "Thov xaiv",
+    "fileUploadAriaLabel": "Xaiv lossis tso cov ntaub ntawv ntawm no kom xa mus",
+    "fileUploadTitle": "Nyem xaiv ib daim ntawv lossis rub nws los rau ntawm no",
+    "fileUploadSubtitle": "Txhawb kev xa ntaub ntawv",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Kaw tag nrho",

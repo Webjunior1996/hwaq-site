@@ -6,7 +6,10 @@ window.hwaqLangFiles.en = {
         sidebarObjectRequired: 'Please provide an object, for example {icon: html}.',
         html2canvasMissing: 'html2canvas is required. Click OK to open the download page.',
         componentPreparing: 'Component is getting ready.',
-        close: 'Close'
+        close: 'Close',
+        formDataError: 'Unable to read form data.',
+        submitFailed: 'Submit failed.',
+        networkError: 'Network error. Please try again.'
     },
     popUps: {
         title: 'Submit feedback',
@@ -17,7 +20,12 @@ window.hwaqLangFiles.en = {
         phone: 'Phone',
         company: 'Company',
         message: 'Message',
-        send: 'Send'
+        send: 'Send',
+        selectPlaceholder: 'Please select',
+        fileUploadAriaLabel: 'Choose or drop files to upload',
+        fileUploadTitle: 'Click to choose a file or drag it here',
+        fileUploadSubtitle: 'Supports file upload',
+        fileNameSeparator: ', '
     },
     shoppingCart: {
         close: 'Close All',

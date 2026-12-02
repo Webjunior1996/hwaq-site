@@ -6,7 +6,10 @@ window.hwaqLangFiles.ms = {
         "sidebarObjectRequired": "Sila berikan objek, contohnya {icon: html}.",
         "html2canvasMissing": "html2canvas diperlukan. Klik OK untuk membuka halaman muat turun.",
         "componentPreparing": "Komponen sedang disediakan.",
-        "close": "Tutup"
+        "close": "Tutup",
+        "formDataError": "Tidak dapat membaca data borang.",
+        "submitFailed": "Penghantaran gagal.",
+        "networkError": "Ralat rangkaian. Sila cuba lagi."
     },
     "popUps": {
         "title": "Hantar maklum balas",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ms = {
         "phone": "Telefon",
         "company": "Syarikat",
         "message": "Mesej",
-        "send": "Hantar"
+        "send": "Hantar",
+    "selectPlaceholder": "Sila pilih",
+    "fileUploadAriaLabel": "Pilih atau lepaskan fail untuk dimuat naik",
+    "fileUploadTitle": "Klik untuk memilih fail atau seret ke sini",
+    "fileUploadSubtitle": "Muat naik fail disokong",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tutup Semua",

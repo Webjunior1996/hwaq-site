@@ -89,7 +89,7 @@ $(document).ready(function () {
 
     $(".svg").filter(function () {
         var that = $(this),
-            lang = window.location.hostname.split('.')[0] ? that.attr('data-lang') : '',
+            lang = document.documentElement.lang ? document.documentElement.lang : that.attr('data-lang'),
             box = that.parent();
         box.load(that.attr('src'), function () {
             box.find('g.' + lang).show().siblings().hide();
@@ -166,37 +166,13 @@ $(document).ready(function () {
         $("#cp-Nav .nav>ul,#cp-Nav .nav>i.mask").fadeToggle(200);
     });
 
-    function formSubmit(url, form) {
-        var sUrl = window.location.search;
-        if (sUrl.indexOf('?gad_source=5') !== -1) {
-            return false;
-        }
-        layer.load(0, { shade: 0.1, shadeClose: false });
-        $.ajax({
-            type: 'post',
-            url: url,
-            processData: false,
-            contentType: false,
-            data: new FormData(form[0]),
-            dataType: 'json',
-            success: function success(data) {
-                layer.closeAll();
-                if (data.status == 200) {
-                    layer.msg(data.result, { icon: 1, time: 4000 });
-                } else {
-                    layer.msg(data.result, { icon: 2, time: 4000 });
-                }
-            }
-        });
-    }
-
     $("form[action] [type='submit']").click(function (e) {
         var $form = $(this).closest('form');
 
         if ($form.serialize().includes('your-message=')) {
             e.preventDefault();
             e.stopPropagation();
-            formSubmit($form.attr('action') ? $form.attr('action') : '/Api/contact/submit/uid/1.html', $form);
+            window.formSubmit($form.attr('action') ? $form.attr('action'):null,$form)
         }
     });
 

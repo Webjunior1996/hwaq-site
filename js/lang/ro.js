@@ -6,7 +6,10 @@ window.hwaqLangFiles.ro = {
         "sidebarObjectRequired": "Vă rugăm să furnizați un obiect, de exemplu {icon: html}.",
         "html2canvasMissing": "Este necesar html2canvas. Faceți clic pe OK pentru a deschide pagina de descărcare.",
         "componentPreparing": "Componenta se pregătește.",
-        "close": "Închide"
+        "close": "Închide",
+        "formDataError": "Datele formularului nu pot fi citite.",
+        "submitFailed": "Trimiterea a eșuat.",
+        "networkError": "Eroare de rețea. Încearcă din nou."
     },
     "popUps": {
         "title": "Trimite feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ro = {
         "phone": "Telefon",
         "company": "Companie",
         "message": "Mesaj",
-        "send": "Trimite"
+        "send": "Trimite",
+    "selectPlaceholder": "Selectați",
+    "fileUploadAriaLabel": "Alegeți sau plasați fișiere pentru încărcare",
+    "fileUploadTitle": "Faceți clic pentru a alege un fișier sau trageți-l aici",
+    "fileUploadSubtitle": "Încărcarea fișierelor este acceptată",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Închide tot",

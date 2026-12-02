@@ -6,7 +6,10 @@ window.hwaqLangFiles.et = {
         "sidebarObjectRequired": "Palun esitage objekt, näiteks {icon: html}.",
         "html2canvasMissing": "html2canvas on nõutav. Laadimislehe avamiseks klõpsake OK.",
         "componentPreparing": "Komponenti valmistatakse ette.",
-        "close": "Sulge"
+        "close": "Sulge",
+        "formDataError": "Vormi andmeid ei saa lugeda.",
+        "submitFailed": "Saatmine ebaõnnestus.",
+        "networkError": "Võrguviga. Palun proovige uuesti."
     },
     "popUps": {
         "title": "Saada tagasisidet",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.et = {
         "phone": "Telefon",
         "company": "Ettevõte",
         "message": "Sõnum",
-        "send": "Saada"
+        "send": "Saada",
+    "selectPlaceholder": "Valige",
+    "fileUploadAriaLabel": "Valige failid või lohistage need üleslaadimiseks siia",
+    "fileUploadTitle": "Faili valimiseks klõpsake või lohistage see siia",
+    "fileUploadSubtitle": "Failide üleslaadimine on toetatud",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Sulge kõik",

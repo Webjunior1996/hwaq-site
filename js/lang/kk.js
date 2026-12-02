@@ -6,7 +6,10 @@ window.hwaqLangFiles.kk = {
         "sidebarObjectRequired": "Нысанды көрсетіңіз, мысалы {icon: html}.",
         "html2canvasMissing": "html2canvas қажет. Жүктеу бетін ашу үшін OK түймесін басыңыз.",
         "componentPreparing": "Компонент дайындалуда.",
-        "close": "Жабу"
+        "close": "Жабу",
+        "formDataError": "Пішін деректерін оқу мүмкін емес.",
+        "submitFailed": "Жіберу сәтсіз аяқталды.",
+        "networkError": "Желі қатесі. Қайталап көріңіз."
     },
     "popUps": {
         "title": "Пікір жіберу",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.kk = {
         "phone": "Телефон",
         "company": "Компания",
         "message": "Хабарлама",
-        "send": "Жіберу"
+        "send": "Жіберу",
+    "selectPlaceholder": "Таңдаңыз",
+    "fileUploadAriaLabel": "Жүктеу үшін файлдарды таңдаңыз немесе осында сүйреп әкеліңіз",
+    "fileUploadTitle": "Файлды таңдау үшін басыңыз немесе осында сүйреп әкеліңіз",
+    "fileUploadSubtitle": "Файл жүктеуіне қолдау көрсетіледі",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Барлығын жабу",

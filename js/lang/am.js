@@ -6,7 +6,10 @@ window.hwaqLangFiles.am = {
         "sidebarObjectRequired": "እባክዎ አንድ ነገር ያቅርቡ፣ ለምሳሌ {icon: html}።",
         "html2canvasMissing": "html2canvas ያስፈልጋል። የማውረድ ገጽን ለመክፈት OK ይጫኑ።",
         "componentPreparing": "ክፍሉ በዝግጅት ላይ ነው።",
-        "close": "ዝጋ"
+        "close": "ዝጋ",
+        "formDataError": "የቅጽ ውሂብን ማንበብ አልተቻለም።",
+        "submitFailed": "ማስገባት አልተሳካም።",
+        "networkError": "የኔትወርክ ስህተት። እባክዎ እንደገና ይሞክሩ።"
     },
     "popUps": {
         "title": "አስተያየት አስገባ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.am = {
         "phone": "ስልክ",
         "company": "ኩባንያ",
         "message": "መልእክት",
-        "send": "ላክ"
+        "send": "ላክ",
+    "selectPlaceholder": "እባክዎ ይምረጡ",
+    "fileUploadAriaLabel": "ለመስቀል ፋይሎችን ይምረጡ ወይም እዚህ ይጣሉ",
+    "fileUploadTitle": "ፋይል ለመምረጥ ይጫኑ ወይም ወደዚህ ይጎትቱ",
+    "fileUploadSubtitle": "የፋይል መስቀል ይደገፋል",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ሁሉንም ዝጋ",

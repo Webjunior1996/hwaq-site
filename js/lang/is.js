@@ -6,7 +6,10 @@ window.hwaqLangFiles.is = {
         "sidebarObjectRequired": "Vinsamlegast gefðu upp hlut, til dæmis {icon: html}.",
         "html2canvasMissing": "html2canvas er krafist. Smelltu á OK til að opna niðurhalssíðuna.",
         "componentPreparing": "Hluti er í undirbúningi.",
-        "close": "Loka"
+        "close": "Loka",
+        "formDataError": "Ekki tókst að lesa skráargögn.",
+        "submitFailed": "Sending mistókst.",
+        "networkError": "Netvillja. Vinsamlegast reyndu aftur."
     },
     "popUps": {
         "title": "Senda endurgjöf",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.is = {
         "phone": "Sími",
         "company": "Fyrirtæki",
         "message": "Skilaboð",
-        "send": "Senda"
+        "send": "Senda",
+    "selectPlaceholder": "Veldu",
+    "fileUploadAriaLabel": "Veldu eða slepptu skrám hér til að hlaða upp",
+    "fileUploadTitle": "Smelltu til að velja skrá eða dragðu hana hingað",
+    "fileUploadSubtitle": "Skráaupphleðsla studd",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Loka öllu",

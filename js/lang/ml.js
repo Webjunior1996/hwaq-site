@@ -6,7 +6,10 @@ window.hwaqLangFiles.ml = {
         "sidebarObjectRequired": "ഒരു ഒബ്ജക്റ്റ് നൽകുക, ഉദാഹരണത്തിന് {icon: html}.",
         "html2canvasMissing": "html2canvas ആവശ്യമാണ്. ഡൗൺലോഡ് പേജ് തുറക്കാൻ ശരി ക്ലിക്കുചെയ്യുക.",
         "componentPreparing": "ഘടകം തയ്യാറാകുന്നു.",
-        "close": "അടയ്ക്കുക"
+        "close": "അടയ്ക്കുക",
+        "formDataError": "ഫോം ഡാറ്റ വായിക്കാനായില്ല.",
+        "submitFailed": "സമർപ്പിക്കൽ പരാജയപ്പെട്ടു.",
+        "networkError": "നെറ്റ്‌വർക്ക് പിശക്. വീണ്ടും ശ്രമിക്കുക."
     },
     "popUps": {
         "title": "ഫീഡ്ബാക്ക് സമർപ്പിക്കുക",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ml = {
         "phone": "ഫോൺ",
         "company": "കമ്പനി",
         "message": "സന്ദേശം",
-        "send": "അയയ്ക്കുക"
+        "send": "അയയ്ക്കുക",
+    "selectPlaceholder": "ദയവായി തിരഞ്ഞെടുക്കുക",
+    "fileUploadAriaLabel": "അപ്‌ലോഡ് ചെയ്യാൻ ഫയലുകൾ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ഇവിടെ ഇടുക",
+    "fileUploadTitle": "ഫയൽ തിരഞ്ഞെടുക്കാൻ ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ ഇവിടെ വലിച്ചിടുക",
+    "fileUploadSubtitle": "ഫയൽ അപ്‌ലോഡ് പിന്തുണയ്ക്കുന്നു",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "എല്ലാം അടയ്ക്കുക",

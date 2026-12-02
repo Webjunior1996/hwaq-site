@@ -6,7 +6,10 @@ window.hwaqLangFiles.la = {
         "sidebarObjectRequired": "Quaeso, obiectum praebe, verbi gratia {icon: html}.",
         "html2canvasMissing": "html2canvas necessarium est. Preme OK ut paginam onerandi aperias.",
         "componentPreparing": "Componentum paratur.",
-        "close": "Claudere"
+        "close": "Claudere",
+        "formDataError": "Data formularum legi non possunt.",
+        "submitFailed": "Missio defecit.",
+        "networkError": "Error retis. Quaeso iterum conare."
     },
     "popUps": {
         "title": "Sententiam mitte",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.la = {
         "phone": "Telephonum",
         "company": "Societas",
         "message": "Nuntius",
-        "send": "Mitte"
+        "send": "Mitte",
+    "selectPlaceholder": "Elige",
+    "fileUploadAriaLabel": "Elige aut depone tabulas hic ad imponendum",
+    "fileUploadTitle": "Clicca ut tabulam eligas aut huc trahe",
+    "fileUploadSubtitle": "Impositio tabularum sustinetur",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Omnia claudere",

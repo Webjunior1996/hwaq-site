@@ -6,7 +6,10 @@ window.hwaqLangFiles.yo = {
         "sidebarObjectRequired": "Jọwọ pese ohun kan, fun apẹẹrẹ {icon: html}.",
         "html2canvasMissing": "html2canvas ni a nilo. Tẹ OK lati ṣii oju-iwe igbasilẹ.",
         "componentPreparing": "Ẹya naa n murasilẹ.",
-        "close": "Pa"
+        "close": "Pa",
+        "formDataError": "Ko le ka ka data fọọmu.",
+        "submitFailed": "Fifiranṣẹ kuna.",
+        "networkError": "Aṣiṣe nẹtiwọọki. Jọwọ gbiyanju lẹẹkansi."
     },
     "popUps": {
         "title": "Fi esi ranṣẹ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.yo = {
         "phone": "Foonu",
         "company": "Ile-iṣẹ",
         "message": "Ifiranṣẹ",
-        "send": "Firanṣẹ"
+        "send": "Firanṣẹ",
+    "selectPlaceholder": "Jọwọ yan",
+    "fileUploadAriaLabel": "Yan tabi ju awọn faili silẹ nibi lati gbe wọn soke",
+    "fileUploadTitle": "Tẹ lati yan faili tabi fa a si ibi",
+    "fileUploadSubtitle": "A ṣe atilẹyin gbigbe faili soke",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Pa Gbogbo",

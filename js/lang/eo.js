@@ -6,7 +6,10 @@ window.hwaqLangFiles.eo = {
         "sidebarObjectRequired": "Bonvolu provizi objekton, ekzemple {icon: html}.",
         "html2canvasMissing": "html2canvas estas bezonata. Klaku OK por malfermi la elŝutan paĝon.",
         "componentPreparing": "La komponanto pretiĝas.",
-        "close": "Fermi"
+        "close": "Fermi",
+        "formDataError": "Ne eblas legi la datumojn de la formularo.",
+        "submitFailed": "Sendado malsukcesis.",
+        "networkError": "Reta eraro. Bonvolu reprovi."
     },
     "popUps": {
         "title": "Sendi rimarkojn",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.eo = {
         "phone": "Telefono",
         "company": "Kompanio",
         "message": "Mesaĝo",
-        "send": "Sendi"
+        "send": "Sendi",
+    "selectPlaceholder": "Bonvolu elekti",
+    "fileUploadAriaLabel": "Elektu aŭ faligu dosierojn ĉi tie por alŝuti",
+    "fileUploadTitle": "Alklaku por elekti dosieron aŭ trenu ĝin ĉi tien",
+    "fileUploadSubtitle": "Alŝuto de dosieroj estas subtenata",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Fermi ĉion",

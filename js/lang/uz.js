@@ -6,7 +6,10 @@ window.hwaqLangFiles.uz = {
         "sidebarObjectRequired": "Iltimos, ob'ektni taqdim eting, masalan {icon: html}.",
         "html2canvasMissing": "html2canvas talab qilinadi. Yuklab olish sahifasini ochish uchun OK tugmasini bosing.",
         "componentPreparing": "Komponent tayyorlanmoqda.",
-        "close": "Yopish"
+        "close": "Yopish",
+        "formDataError": "Shakl ma'lumotlarini o'qib bo'lmadi.",
+        "submitFailed": "Yuborish amalga oshmadi.",
+        "networkError": "Tarmoq xatosi. Qayta urinib ko'ring."
     },
     "popUps": {
         "title": "Fikr-mulohaza yuborish",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.uz = {
         "phone": "Telefon",
         "company": "Kompaniya",
         "message": "Xabar",
-        "send": "Yuborish"
+        "send": "Yuborish",
+    "selectPlaceholder": "Tanlang",
+    "fileUploadAriaLabel": "Yuklash uchun fayllarni tanlang yoki bu yerga tashlang",
+    "fileUploadTitle": "Fayl tanlash uchun bosing yoki uni bu yerga torting",
+    "fileUploadSubtitle": "Fayl yuklash qo‘llab-quvvatlanadi",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Hammasini yopish",

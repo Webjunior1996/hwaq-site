@@ -6,7 +6,10 @@ window.hwaqLangFiles.kr = {
         "sidebarObjectRequired": "객체를 제공해 주세요. 예: {icon: html}.",
         "html2canvasMissing": "html2canvas가 필요합니다. 확인을 클릭하면 다운로드 페이지가 열립니다.",
         "componentPreparing": "구성 요소를 준비하는 중입니다.",
-        "close": "닫기"
+        "close": "닫기",
+        "formDataError": "양식 데이터를 읽을 수 없습니다.",
+        "submitFailed": "제출에 실패했습니다.",
+        "networkError": "네트워크 오류입니다. 다시 시도해 주세요."
     },
     "popUps": {
         "title": "피드백 제출",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.kr = {
         "phone": "전화",
         "company": "회사",
         "message": "메시지",
-        "send": "보내기"
+        "send": "보내기",
+    "selectPlaceholder": "선택하세요",
+    "fileUploadAriaLabel": "업로드할 파일을 선택하거나 여기에 놓으세요",
+    "fileUploadTitle": "클릭하여 파일을 선택하거나 여기로 끌어오세요",
+    "fileUploadSubtitle": "파일 업로드 지원",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "모두 닫기",

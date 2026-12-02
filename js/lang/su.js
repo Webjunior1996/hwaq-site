@@ -6,7 +6,10 @@ window.hwaqLangFiles.su = {
         "sidebarObjectRequired": "Punten masihan hiji obyék, contona {icon: html}.",
         "html2canvasMissing": "html2canvas diperyogikeun. Pencét OK pikeun muka halaman undeuran.",
         "componentPreparing": "Komponén nuju disiapkeun.",
-        "close": "Tutup"
+        "close": "Tutup",
+        "formDataError": "Teu bisa maca data formulir.",
+        "submitFailed": "Kiriman gagal.",
+        "networkError": "Kasalahan jaringan. Mangga cobian deui."
     },
     "popUps": {
         "title": "Kirim tanggapan",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.su = {
         "phone": "Telepon",
         "company": "Pausahaan",
         "message": "Pesen",
-        "send": "Kirim"
+        "send": "Kirim",
+    "selectPlaceholder": "Punten pilih",
+    "fileUploadAriaLabel": "Pilih atawa teundeun file di dieu pikeun diunggah",
+    "fileUploadTitle": "Klik pikeun milih file atawa sered ka dieu",
+    "fileUploadSubtitle": "Unggah file dirojong",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tutup Sadayana",

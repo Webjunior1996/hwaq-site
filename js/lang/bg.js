@@ -6,7 +6,10 @@ window.hwaqLangFiles.bg = {
         "sidebarObjectRequired": "Моля, предоставете обект, например {icon: html}.",
         "html2canvasMissing": "Изисква се html2canvas. Кликнете върху OK, за да отворите страницата за изтегляне.",
         "componentPreparing": "Компонентът се подготвя.",
-        "close": "Затвори"
+        "close": "Затвори",
+        "formDataError": "Данните от формуляра не могат да бъдат прочетени.",
+        "submitFailed": "Изпращането е неуспешно.",
+        "networkError": "Мрежова грешка. Моля, опитайте отново."
     },
     "popUps": {
         "title": "Изпрати отзив",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.bg = {
         "phone": "Телефон",
         "company": "Компания",
         "message": "Съобщение",
-        "send": "Изпрати"
+        "send": "Изпрати",
+    "selectPlaceholder": "Изберете",
+    "fileUploadAriaLabel": "Изберете или пуснете файлове за качване",
+    "fileUploadTitle": "Щракнете, за да изберете файл, или го плъзнете тук",
+    "fileUploadSubtitle": "Качването на файлове се поддържа",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Затвори всички",

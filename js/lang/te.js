@@ -6,7 +6,10 @@ window.hwaqLangFiles.te = {
         "sidebarObjectRequired": "దయచేసి ఒక వస్తువును అందించండి, ఉదాహరణకు {icon: html}.",
         "html2canvasMissing": "html2canvas అవసరం. డౌన్‌లోడ్ పేజీని తెరవడానికి OK క్లిక్ చేయండి.",
         "componentPreparing": "భాగం సిద్ధమవుతోంది.",
-        "close": "మూసివేయి"
+        "close": "మూసివేయి",
+        "formDataError": "ఫారమ్ డేటాను చదవలేకపోయాము.",
+        "submitFailed": "సమర్పణ విఫలమైంది.",
+        "networkError": "నెట్‌వర్క్ లోపం. దయచేసి మళ్లీ ప్రయత్నించండి."
     },
     "popUps": {
         "title": "అభిప్రాయాన్ని సమర్పించండి",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.te = {
         "phone": "ఫోన్",
         "company": "కంపెనీ",
         "message": "సందేశం",
-        "send": "పంపండి"
+        "send": "పంపండి",
+    "selectPlaceholder": "దయచేసి ఎంచుకోండి",
+    "fileUploadAriaLabel": "అప్‌లోడ్ చేయడానికి ఫైళ్లను ఎంచుకోండి లేదా ఇక్కడ వదలండి",
+    "fileUploadTitle": "ఫైల్ ఎంచుకోవడానికి క్లిక్ చేయండి లేదా ఇక్కడికి లాగండి",
+    "fileUploadSubtitle": "ఫైల్ అప్‌లోడ్‌కు మద్దతు ఉంది",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "అన్నీ మూసివేయి",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.hy = {
         "sidebarObjectRequired": "Խնդրում ենք տրամադրել օբյեկտ, օրինակ {icon: html}:",
         "html2canvasMissing": "Պահանջվում է html2canvas: Սեղմեք OK՝ ներբեռնման էջը բացելու համար:",
         "componentPreparing": "Բաղադրիչը պատրաստվում է:",
-        "close": "Փակել"
+        "close": "Փակել",
+        "formDataError": "Չհաջողվեց կարդալ ձևաթղթի տվյալները։",
+        "submitFailed": "Ուղարկումը ձախողվեց։",
+        "networkError": "Ցանցի սխալ։ Խնդրում ենք կրկին փորձել։"
     },
     "popUps": {
         "title": "Ուղարկել արձագանք",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.hy = {
         "phone": "Հեռախոս",
         "company": "Ընկերություն",
         "message": "Հաղորդագրություն",
-        "send": "Ուղարկել"
+        "send": "Ուղարկել",
+    "selectPlaceholder": "Խնդրում ենք ընտրել",
+    "fileUploadAriaLabel": "Ընտրեք կամ այստեղ գցեք ֆայլերը վերբեռնելու համար",
+    "fileUploadTitle": "Սեղմեք՝ ֆայլ ընտրելու կամ այն այստեղ քաշելու համար",
+    "fileUploadSubtitle": "Ֆայլերի վերբեռնումը աջակցվում է",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Փակել բոլորը",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.jw = {
         "sidebarObjectRequired": "Mangga wenehake obyek, contone {icon: html}.",
         "html2canvasMissing": "html2canvas dibutuhake. Klik OK kanggo mbukak kaca download.",
         "componentPreparing": "Komponen lagi disiapake.",
-        "close": "Tutup"
+        "close": "Tutup",
+        "formDataError": "Ora bisa maca data formulir.",
+        "submitFailed": "Kiriman gagal.",
+        "networkError": "Kesalahan jaringan. Coba maneh."
     },
     "popUps": {
         "title": "Kirim tanggapan",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.jw = {
         "phone": "Telpon",
         "company": "Perusahaan",
         "message": "Pesen",
-        "send": "Kirim"
+        "send": "Kirim",
+    "selectPlaceholder": "Mangga pilih",
+    "fileUploadAriaLabel": "Pilih utawa selehake berkas ing kene kanggo diunggah",
+    "fileUploadTitle": "Klik kanggo milih berkas utawa seret menyang kene",
+    "fileUploadSubtitle": "Unggah berkas didhukung",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tutup kabeh",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.kn = {
         "sidebarObjectRequired": "ದಯವಿಟ್ಟು ಒಂದು ವಸ್ತುವನ್ನು ಒದಗಿಸಿ, ಉದಾಹರಣೆಗೆ {icon: html}.",
         "html2canvasMissing": "html2canvas ಅಗತ್ಯವಿದೆ. ಡೌನ್‌ಲೋಡ್ ಪುಟವನ್ನು ತೆರೆಯಲು OK ಕ್ಲಿಕ್ ಮಾಡಿ.",
         "componentPreparing": "ಘಟಕ ಸಿದ್ಧವಾಗುತ್ತಿದೆ.",
-        "close": "ಮುಚ್ಚಿ"
+        "close": "ಮುಚ್ಚಿ",
+        "formDataError": "ಫಾರ್ಮ್ ಡೇಟಾವನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+        "submitFailed": "ಸಲ್ಲಿಸುವಿಕೆ ವಿಫಲವಾಗಿದೆ.",
+        "networkError": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
     },
     "popUps": {
         "title": "ಪ್ರತಿಕ್ರಿಯೆ ಸಲ್ಲಿಸಿ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.kn = {
         "phone": "ದೂರವಾಣಿ",
         "company": "ಕಂಪನಿ",
         "message": "ಸಂದೇಶ",
-        "send": "ಕಳುಹಿಸಿ"
+        "send": "ಕಳುಹಿಸಿ",
+    "selectPlaceholder": "ದಯವಿಟ್ಟು ಆಯ್ಕೆಮಾಡಿ",
+    "fileUploadAriaLabel": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಇಲ್ಲಿ ಬಿಡಿ",
+    "fileUploadTitle": "ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ ಇಲ್ಲಿಗೆ ಎಳೆಯಿರಿ",
+    "fileUploadSubtitle": "ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಬೆಂಬಲಿತವಾಗಿದೆ",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ಎಲ್ಲವನ್ನು ಮುಚ್ಚಿ",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.fy = {
         "sidebarObjectRequired": "Lever asjebleaft in objekt, bygelyks {icon: html}.",
         "html2canvasMissing": "html2canvas is fereaske. Klik op OK om de downloadside te iepenjen.",
         "componentPreparing": "De komponint wurdt klearmakke.",
-        "close": "Slute"
+        "close": "Slute",
+        "formDataError": "Kin formuliergegevens net lêze.",
+        "submitFailed": "Ferstellen mislearre.",
+        "networkError": "Netwurkflater. Besykje it opnij."
     },
     "popUps": {
         "title": "Stjoer feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.fy = {
         "phone": "Telefoan",
         "company": "Bedriuw",
         "message": "Berjocht",
-        "send": "Stjoer"
+        "send": "Stjoer",
+    "selectPlaceholder": "Selektearje",
+    "fileUploadAriaLabel": "Kies bestannen of sleep se hjirhinne om te uploaden",
+    "fileUploadTitle": "Klik om in bestân te kiezen of sleep it hjirhinne",
+    "fileUploadSubtitle": "Bestânsupload wurdt stipe",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Slút alles",

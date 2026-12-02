@@ -6,7 +6,10 @@ window.hwaqLangFiles.lo = {
         "sidebarObjectRequired": "ກະລຸນາໃຫ້ວັດຖຸໜຶ່ງ, ຕົວຢ່າງເຊັ່ນ {icon: html}.",
         "html2canvasMissing": "ຕ້ອງມີ html2canvas. ຄລິກ OK ເພື່ອເປີດໜ້າດາວໂຫຼດ.",
         "componentPreparing": "ກຳລັງກະກຽມອົງປະກອບ.",
-        "close": "ປິດ"
+        "close": "ປິດ",
+        "formDataError": "ບໍ່ສາມາດອ່ານຂໍ້ມູນແບບຟອມໄດ້.",
+        "submitFailed": "ການສົ່ງລົ້ມເຫລວ.",
+        "networkError": "ຂໍ້ຜິດພາດເຄືອຂ່າຍ. ກະລຸນາລອງອີກຄັ້ງ."
     },
     "popUps": {
         "title": "ສົ່ງຄຳຕິຊົມ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.lo = {
         "phone": "ໂທລະສັບ",
         "company": "ບໍລິສັດ",
         "message": "ຂໍ້ຄວາມ",
-        "send": "ສົ່ງ"
+        "send": "ສົ່ງ",
+    "selectPlaceholder": "ກະລຸນາເລືອກ",
+    "fileUploadAriaLabel": "ເລືອກ ຫຼື ວາງໄຟລ໌ທີ່ນີ້ເພື່ອອັບໂຫຼດ",
+    "fileUploadTitle": "ຄລິກເພື່ອເລືອກໄຟລ໌ ຫຼື ລາກມັນມາທີ່ນີ້",
+    "fileUploadSubtitle": "ຮອງຮັບການອັບໂຫຼດໄຟລ໌",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ປິດທັງໝົດ",

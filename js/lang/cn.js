@@ -6,7 +6,10 @@ window.hwaqLangFiles.cn = {
         "sidebarObjectRequired": "请提供一个对象，例如 {icon: html}。",
         "html2canvasMissing": "需要 html2canvas。点击“确定”打开下载页面。",
         "componentPreparing": "组件正在准备中。",
-        "close": "关闭"
+        "close": "关闭",
+        "formDataError": "无法读取表单数据。",
+        "submitFailed": "提交失败。",
+        "networkError": "网络错误，请重试。"
     },
     "popUps": {
         "title": "提交反馈",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.cn = {
         "phone": "电话",
         "company": "公司",
         "message": "留言",
-        "send": "发送"
+        "send": "发送",
+    "selectPlaceholder": "请选择",
+    "fileUploadAriaLabel": "选择文件或将文件拖放到此处上传",
+    "fileUploadTitle": "点击选择文件或将文件拖到此处",
+    "fileUploadSubtitle": "支持文件上传",
+    "fileNameSeparator": "、"
     },
     "shoppingCart": {
         "close": "全部关闭",

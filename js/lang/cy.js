@@ -6,7 +6,10 @@ window.hwaqLangFiles.cy = {
         "sidebarObjectRequired": "Darparwch wrthrych, er enghraifft {icon: html}.",
         "html2canvasMissing": "Mae angen html2canvas. Cliciwch OK i agor y dudalen lawrlwytho.",
         "componentPreparing": "Mae'r elfen yn cael ei pharatoi.",
-        "close": "Cau"
+        "close": "Cau",
+        "formDataError": "Methu darllen data'r ffurflen.",
+        "submitFailed": "Methodd y cyflwyniad.",
+        "networkError": "Gwall rhwydwaith. Rhowch gynnig arall arni."
     },
     "popUps": {
         "title": "Anfon adborth",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.cy = {
         "phone": "Ffôn",
         "company": "Cwmni",
         "message": "Neges",
-        "send": "Anfon"
+        "send": "Anfon",
+    "selectPlaceholder": "Dewiswch",
+    "fileUploadAriaLabel": "Dewiswch neu ollwng ffeiliau i’w huwchlwytho",
+    "fileUploadTitle": "Cliciwch i ddewis ffeil neu llusgwch hi yma",
+    "fileUploadSubtitle": "Cefnogir uwchlwytho ffeiliau",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Cau Popeth",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.cs = {
         "sidebarObjectRequired": "Zadejte prosím objekt, například {icon: html}.",
         "html2canvasMissing": "Je vyžadován html2canvas. Kliknutím na OK otevřete stránku ke stažení.",
         "componentPreparing": "Komponenta se připravuje.",
-        "close": "Zavřít"
+        "close": "Zavřít",
+        "formDataError": "Data formuláře nelze načíst.",
+        "submitFailed": "Odeslání se nezdařilo.",
+        "networkError": "Chyba sítě. Zkuste to prosím znovu."
     },
     "popUps": {
         "title": "Odeslat zpětnou vazbu",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.cs = {
         "phone": "Telefon",
         "company": "Společnost",
         "message": "Zpráva",
-        "send": "Odeslat"
+        "send": "Odeslat",
+    "selectPlaceholder": "Vyberte",
+    "fileUploadAriaLabel": "Vyberte soubory nebo je sem přetáhněte k nahrání",
+    "fileUploadTitle": "Kliknutím vyberte soubor nebo jej sem přetáhněte",
+    "fileUploadSubtitle": "Nahrávání souborů je podporováno",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Zavřít vše",

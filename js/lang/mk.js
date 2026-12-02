@@ -6,7 +6,10 @@ window.hwaqLangFiles.mk = {
         "sidebarObjectRequired": "Ве молиме наведете објект, на пример {icon: html}.",
         "html2canvasMissing": "Потребен е html2canvas. Кликнете OK за да ја отворите страницата за преземање.",
         "componentPreparing": "Компонентата се подготвува.",
-        "close": "Затвори"
+        "close": "Затвори",
+        "formDataError": "Не можат да се прочитаат податоците од формуларот.",
+        "submitFailed": "Испраќањето не успеа.",
+        "networkError": "Мрежна грешка. Обидете се повторно."
     },
     "popUps": {
         "title": "Испрати повратна информација",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mk = {
         "phone": "Телефон",
         "company": "Компанија",
         "message": "Порака",
-        "send": "Испрати"
+        "send": "Испрати",
+    "selectPlaceholder": "Изберете",
+    "fileUploadAriaLabel": "Изберете или повлечете датотеки за поставување",
+    "fileUploadTitle": "Кликнете за да изберете датотека или повлечете ја тука",
+    "fileUploadSubtitle": "Поставувањето датотеки е поддржано",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Затвори сè",

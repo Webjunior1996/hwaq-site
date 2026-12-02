@@ -6,7 +6,10 @@ window.hwaqLangFiles.bn = {
         "sidebarObjectRequired": "অনুগ্রহ করে একটি অবজেক্ট প্রদান করুন, যেমন {icon: html}।",
         "html2canvasMissing": "html2canvas প্রয়োজন। ডাউনলোড পেজ খুলতে OK ক্লিক করুন।",
         "componentPreparing": "কম্পোনেন্ট প্রস্তুত হচ্ছে।",
-        "close": "বন্ধ"
+        "close": "বন্ধ",
+        "formDataError": "ফর্ম ডেটা পড়া যায়নি।",
+        "submitFailed": "জমা দেওয়া ব্যর্থ হয়েছে।",
+        "networkError": "নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে আবার চেষ্টা করুন।"
     },
     "popUps": {
         "title": "মতামত জমা দিন",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.bn = {
         "phone": "ফোন",
         "company": "কোম্পানি",
         "message": "বার্তা",
-        "send": "পাঠান"
+        "send": "পাঠান",
+    "selectPlaceholder": "অনুগ্রহ করে নির্বাচন করুন",
+    "fileUploadAriaLabel": "আপলোড করতে ফাইল নির্বাচন করুন বা এখানে ছেড়ে দিন",
+    "fileUploadTitle": "ফাইল নির্বাচন করতে ক্লিক করুন বা এখানে টেনে আনুন",
+    "fileUploadSubtitle": "ফাইল আপলোড সমর্থিত",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "সব বন্ধ করুন",

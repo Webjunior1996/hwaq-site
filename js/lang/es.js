@@ -6,7 +6,10 @@ window.hwaqLangFiles.es = {
         "sidebarObjectRequired": "Proporcione un objeto, por ejemplo {icon: html}.",
         "html2canvasMissing": "Se requiere html2canvas. Haga clic en Aceptar para abrir la página de descarga.",
         "componentPreparing": "El componente se está preparando.",
-        "close": "Cerrar"
+        "close": "Cerrar",
+        "formDataError": "No se pueden leer los datos del formulario.",
+        "submitFailed": "Error al enviar.",
+        "networkError": "Error de red. Inténtalo de nuevo."
     },
     "popUps": {
         "title": "Enviar comentarios",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.es = {
         "phone": "Teléfono",
         "company": "Empresa",
         "message": "Mensaje",
-        "send": "Enviar"
+        "send": "Enviar",
+    "selectPlaceholder": "Seleccione",
+    "fileUploadAriaLabel": "Elija archivos o arrástrelos aquí para subirlos",
+    "fileUploadTitle": "Haga clic para elegir un archivo o arrástrelo aquí",
+    "fileUploadSubtitle": "Carga de archivos compatible",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Cerrar todo",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.si = {
         "sidebarObjectRequired": "කරුණාකර වස්තුවක් සපයන්න, උදාහරණයක් ලෙස {icon: html}.",
         "html2canvasMissing": "html2canvas අවශ්‍ය වේ. බාගත කිරීමේ පිටුව විවෘත කිරීමට OK ක්ලික් කරන්න.",
         "componentPreparing": "සංරචකය සූදානම් වෙමින් පවතී.",
-        "close": "වසන්න"
+        "close": "වසන්න",
+        "formDataError": "පෝරම දත්ත කියවිය නොහැක.",
+        "submitFailed": "ඉදිරිපත් කිරීම අසාර්ථක විය.",
+        "networkError": "ජාල දෝෂයකි. කරුණාකර නැවත උත්සාහ කරන්න."
     },
     "popUps": {
         "title": "ප්‍රතිපෝෂණය ඉදිරිපත් කරන්න",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.si = {
         "phone": "දුරකථන",
         "company": "සමාගම",
         "message": "පණිවිඩය",
-        "send": "යවන්න"
+        "send": "යවන්න",
+    "selectPlaceholder": "කරුණාකර තෝරන්න",
+    "fileUploadAriaLabel": "උඩුගත කිරීමට ගොනු තෝරන්න හෝ මෙහි දමන්න",
+    "fileUploadTitle": "ගොනුවක් තේරීමට ක්ලික් කරන්න හෝ මෙහි ඇද දමන්න",
+    "fileUploadSubtitle": "ගොනු උඩුගත කිරීම සහාය වේ",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "සියල්ල වසන්න",

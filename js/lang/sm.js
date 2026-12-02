@@ -6,7 +6,10 @@ window.hwaqLangFiles.sm = {
         "sidebarObjectRequired": "Faamolemole tuuina mai se mea, mo se faataitaiga {icon: html}.",
         "html2canvasMissing": "E manaʻomia le html2canvas. Kiliki OK e tatala ai le itulau laʻuina i lalo.",
         "componentPreparing": "O loʻo saunia le vaega.",
-        "close": "Tapuni"
+        "close": "Tapuni",
+        "formDataError": "E le mafai ona faitau fa'amaumauga o le fomu.",
+        "submitFailed": "Ua le manuia le lafoina.",
+        "networkError": "Sese o le initaneti. Fa'amolemole toe taumafai."
     },
     "popUps": {
         "title": "Auina atu manatu",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sm = {
         "phone": "Telefoni",
         "company": "Kamupani",
         "message": "Feʻau",
-        "send": "Auina"
+        "send": "Auina",
+    "selectPlaceholder": "Faamolemole filifili",
+    "fileUploadAriaLabel": "Filifili pe lafo faila iinei e lafo ai",
+    "fileUploadTitle": "Kiliki e filifili se faila pe toso mai iinei",
+    "fileUploadSubtitle": "E lagolagoina le lafoina o faila",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tapuni Uma",

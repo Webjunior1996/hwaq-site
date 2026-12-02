@@ -67,6 +67,53 @@ $(document).ready(function () {
             console.warn(message);
         }
     }
+    // Unified AJAX form submission; keeps the legacy formSubmit(url, form) signature.
+    function hwaqFormSubmit(url, form, options) {
+        options = options || {};
+        url = url || '/Api/contact/submit/uid/1.html';
+        var search = window.location.search || '';
+        if (search.indexOf('?gad_source=5') !== -1) return false;
+        var $form = form && form.jquery ? form : $(form);
+        if (!$form.length || !$form[0]) return false;
+        var data;
+        try {
+            data = options.data || new FormData($form[0]);
+        } catch (e) {
+            layerMsg(options.formDataError || getLangText('common', 'formDataError', ''), { icon: 2, time: 4000 });
+            return false;
+        }
+        if (window.layer && layer.load) layer.load(0, { shade: 0.1, shadeClose: false });
+        $.ajax({
+            type: options.method || 'post',
+            url: url,
+            processData: options.processData === true ? true : false,
+            contentType: options.contentType === true ? 'application/x-www-form-urlencoded; charset=UTF-8' : false,
+            data: data,
+            dataType: options.dataType || 'json',
+            success: function (response) {
+                closeLayerAll();
+                if (response && response.status == 200) {
+                    layerMsg(response.result, { icon: 1, time: options.time || 4000 });
+                    if (typeof options.onSuccess === 'function') options.onSuccess(response);
+                } else {
+                    layerMsg(response && response.result ? response.result : (options.errorText || getLangText('common', 'submitFailed', '')), { icon: 2, time: options.time || 4000 });
+                    if (typeof options.onError === 'function') options.onError(response);
+                }
+            },
+            error: function (xhr, status, error) {
+                // A validation-aborted request must not close the validation message.
+                // ajaxAbort displays that message before abort() triggers this callback.
+                if (xhr && xhr.hwaqContentTooShort) return;
+                closeLayerAll();
+                layerMsg(options.networkError || getLangText('common', 'networkError', ''), { icon: 2, time: options.time || 4000 });
+                if (typeof options.onError === 'function') options.onError(xhr, status, error);
+            }
+        });
+        return false;
+    }
+    window.formSubmit = function (url, form) {
+        return hwaqFormSubmit(url, form);
+    };
     function safeCall(name, handler) {
         try {
             return handler && handler();
@@ -536,6 +583,10 @@ $(document).ready(function () {
     function hasOwnHwaqOption(name) {
         return window.hwaqOptions && typeof window.hwaqOptions === 'object' && Object.prototype.hasOwnProperty.call(window.hwaqOptions, name);
     }
+    function isFeatureEnabled(name) {
+        var features = window.hwaqOptions && window.hwaqOptions.features;
+        return !(features && Object.prototype.hasOwnProperty.call(features, name) && features[name] === false);
+    }
     function serializeGlobalValue(value) {
         try {
             return JSON.stringify(value);
@@ -864,6 +915,72 @@ $(document).ready(function () {
                 cookiePrivacy: getCookiePrivacyConfig()
             };
         },
+        formSubmit: function formSubmit(url, form, options) {
+            return hwaqFormSubmit(url, form, options);
+        },
+        getFeature: function getFeature(name) {
+            return isFeatureEnabled(name);
+        },
+        setFeature: function setFeature(name, enabled) {
+            if (!window.hwaqOptions || typeof window.hwaqOptions !== 'object') window.hwaqOptions = {};
+            if (!window.hwaqOptions.features || typeof window.hwaqOptions.features !== 'object') window.hwaqOptions.features = {};
+            window.hwaqOptions.features[name] = enabled !== false;
+            if (name === 'cookiePrivacy' && enabled === false) $('#hwaq_cookie_privacy').remove();
+            if (name === 'advertising' && enabled === false) $('#Advertising').hide();
+            if (name === 'sidebarTop' && enabled === false) $(document).off('click.hwaqDefaultSidebarTop');
+            return enabled !== false;
+        },
+        refreshDefaultFeatures: function refreshDefaultFeatures() {
+            if (isFeatureEnabled('backImg')) {
+                $('.backImg-fixed').each(function () {
+                    $.plugin.BG_parallax($(this), $(this).attr('data-sp'));
+                });
+            } else {
+                $('.backImg-fixed').each(function () {
+                    var ns = $(this).data('hwaqBgNs');
+                    if (ns) $(window).off(ns);
+                });
+            }
+
+            if (isFeatureEnabled('numberPlus')) {
+                $('.number-Plus').each(function () {
+                    if (!$(this).data('hwaqNumberPlusInitialized')) {
+                        $(this).data('hwaqNumberPlusInitialized', true);
+                        $.plugin.NUMBER_plus($(this));
+                    }
+                });
+            }
+
+            if (isFeatureEnabled('advertising')) {
+                if ($.cookie && $.cookie('Advertising') !== undefined) $('#Advertising').hide();
+                $('#Advertising .close').off('click.hwaqDefaultAdvertising').on('click.hwaqDefaultAdvertising', function () {
+                    $('#Advertising').fadeOut(200);
+                    if ($.cookie) $.cookie('Advertising', '1', { path: '/' });
+                });
+            } else {
+                $('#Advertising').hide();
+                $('#Advertising .close').off('click.hwaqDefaultAdvertising');
+            }
+
+            if (isFeatureEnabled('sidebarTop')) {
+                $(document).off('click.hwaqDefaultSidebarTop').on('click.hwaqDefaultSidebarTop', '#sidebar .top', function () {
+                    $('body,html').animate({ scrollTop: 0 }, 1000);
+                });
+            } else {
+                $(document).off('click.hwaqDefaultSidebarTop');
+                $('#sidebar .top').off('click.hwaqSidebar click.sidebar');
+            }
+
+            if (isFeatureEnabled('cookiePrivacy')) {
+                window.hwaqCookiePrivacy = window.hwaqCookiePrivacy || { type: 'banner', position: 'bottom' };
+            } else {
+                $('#hwaq_cookie_privacy').remove();
+            }
+            return true;
+        },
+        initDefaultFeatures: function initDefaultFeatures() {
+            return $.plugin.refreshDefaultFeatures();
+        },
         refreshLang: function refreshLang(nextLang) {
             var targetLang = nextLang;
             if (targetLang && typeof targetLang === 'object') targetLang = targetLang.lang;
@@ -891,6 +1008,7 @@ $(document).ready(function () {
             return $.plugin.SmoothScroll();
         },
         NUMBER_plus: function NUMBER_plus(obj, set_num, speed, callback) {
+            if (!isFeatureEnabled('numberPlus')) return false;
             obj = toJq(obj);
             if (!hasElement(obj)) return false;
 
@@ -906,7 +1024,8 @@ $(document).ready(function () {
             }
 
             var duration = option.duration || 2000;
-            var autoPlay = option.auto !== false;   // 保留原逻辑，尽管未直接使用
+            var autoPlay = option.auto !== false;
+            obj.data('hwaqNumberPlusInitialized', true);   // 保留原逻辑，尽管未直接使用
 
             var items = obj.find('em');
             if (!items.length) items = obj;
@@ -1033,6 +1152,7 @@ $(document).ready(function () {
             };
         },
         BG_parallax: function BG_parallax(obj, speed) {
+            if (!isFeatureEnabled('backImg')) return false;
             obj = toJq(obj);
             if (!hasElement(obj)) return false;
             if (!speed && speed !== 0) speed = .5;
@@ -1108,6 +1228,14 @@ $(document).ready(function () {
         },
         Pop_Ups: function Pop_Ups(obj, model, btn_, option) {
             var config = $.extend(true, {}, option || {});
+            window.hwaqRefreshVerify = window.hwaqRefreshVerify || function (img) {
+                var $img = $(img || '#imgVerify');
+                if (!$img.length) return;
+                var base = $img.attr('data-refresh-url') || '/Api/contact/vertify/';
+                $img.attr('src', base + Math.floor(Math.random() * 100) + '?_=' + new Date().getTime());
+            };
+            // Legacy captcha refresh function name remains supported.
+            window.fleshVerify = window.fleshVerify || function () { window.hwaqRefreshVerify($('#imgVerify')); };
             setRefreshEntry('popUps', {
                 obj: obj,
                 model: model,
@@ -1163,6 +1291,21 @@ $(document).ready(function () {
 
             function resolveFields() {
                 var fields = $.isArray(config.fields) ? cloneFields(config.fields) : cloneFields(defaultFields);
+
+                // Per-field edits: fieldOverrides / modifyFields, keyed by the original field name.
+                // Example: { email: { placeholder: 'Your email', required: true, attrs: {...} } }
+                var fieldOverrides = config.fieldOverrides || config.modifyFields || {};
+                $.each(fields, function (_, field) {
+                    if (!field || !field.name || !fieldOverrides[field.name]) return;
+                    var override = $.extend(true, {}, fieldOverrides[field.name]);
+                    if (override.attrs) {
+                        field.attrs = $.extend(true, {}, field.attrs || {}, override.attrs);
+                        delete override.attrs;
+                    }
+                    $.extend(true, field, override);
+                });
+
+
                 if (!$.isArray(config.fields)) {
                     if ($.isArray(config.removeFields) && config.removeFields.length) {
                         fields = $.grep(fields, function (field) {
@@ -1171,6 +1314,42 @@ $(document).ready(function () {
                     }
                     if ($.isArray(config.prependFields)) fields = cloneFields(config.prependFields).concat(fields);
                     if ($.isArray(config.appendFields)) fields = fields.concat(cloneFields(config.appendFields));
+                }
+                // Optional CAPTCHA field can be enabled without manually declaring it.
+                if (config.captcha === true && !$.grep(fields, function (field) { return field && field.type === 'captcha'; }).length) {
+                    var captchaField = $.extend(true, { name: 'vertify', type: 'captcha', label: config.captchaLabel || '*验证码' }, config.captchaOptions || {});
+                    var captchaPosition = config.captchaPosition;
+                    if (captchaPosition == null) captchaPosition = fields.length;
+                    if (captchaPosition < 0 || captchaPosition > fields.length) captchaPosition = fields.length;
+                    fields.splice(captchaPosition, 0, captchaField);
+                }
+                // Insert HTML snippets or actual form controls before/after a target field.
+                // HTML: {target:'email', position:'before', html:'...'}
+                // Field: {target:'email', position:'after', field:{type:'text', name:'company', ...}}
+                if ($.isArray(config.insertions)) {
+                    $.each(config.insertions, function (_, insertion) {
+                        if (!insertion) return;
+                        var targetName = insertion.target || insertion.anchor || insertion.name;
+                        if (targetName == null) return;
+                        var targetIndex = -1;
+                        $.each(fields, function (i, field) { if (field && field.name === targetName) { targetIndex = i; return false; } });
+                        if (targetIndex < 0) return;
+                        var insertAt = targetIndex + (insertion.position === 'after' ? 1 : 0);
+                        var insertedField = null;
+                        if (insertion.field && typeof insertion.field === 'object') {
+                            insertedField = $.extend(true, {}, insertion.field);
+                        } else if (insertion.type && insertion.type !== 'html') {
+                            insertedField = $.extend(true, {}, insertion);
+                            delete insertedField.target;
+                            delete insertedField.anchor;
+                            delete insertedField.position;
+                        } else {
+                            var htmlContent = insertion.html != null ? insertion.html : insertion.content;
+                            if (htmlContent == null) return;
+                            insertedField = { type: 'html', html: htmlContent, fullWidth: insertion.fullWidth !== false, itemClass: insertion.className || insertion.itemClass };
+                        }
+                        fields.splice(insertAt, 0, insertedField);
+                    });
                 }
                 return fields;
             }
@@ -1186,21 +1365,91 @@ $(document).ready(function () {
                     var itemAttrHtml = buildAttrs(itemAttrs);
                     return '<li' + (itemAttrHtml ? ' ' + itemAttrHtml : '') + '>' + (field.html || '') + '</li>';
                 }
-                var tag = field.tag || (field.type === 'textarea' ? 'textarea' : 'input');
+                var fieldType = String(field.type || 'text').toLowerCase();
+                var tag = field.tag || (fieldType === 'textarea' ? 'textarea' : fieldType === 'select' ? 'select' : 'input');
                 var inputAttrs = $.extend({}, field.attrs || {});
                 if (!inputAttrs.name && field.name) inputAttrs.name = field.name;
-                if (tag !== 'textarea') inputAttrs.type = field.inputType || field.type || 'text';
-                if (field.placeholder != null) inputAttrs.placeholder = field.placeholder;
+                if (tag !== 'textarea' && tag !== 'select') inputAttrs.type = field.inputType || fieldType;
+                if (field.placeholder != null && tag !== 'textarea') inputAttrs.placeholder = field.placeholder;
                 if (field.readonly) inputAttrs.readonly = 'readonly';
                 if (field.maxlength) inputAttrs.maxlength = field.maxlength;
+                if (field.accept) inputAttrs.accept = field.accept;
+                if (field.multiple) inputAttrs.multiple = true;
+                if (field.required) inputAttrs.required = true;
+                if (field.disabled) inputAttrs.disabled = true;
                 var attrHtml = buildAttrs(inputAttrs);
-                if (field.fullWidth || tag === 'textarea') itemClasses.push('hwaq-popup-span-2');
+                // fullWidth 显式设置时优先遵循用户配置；未设置时保持原有默认排版。
+                var defaultFullWidth = tag === 'textarea' || tag === 'select' || fieldType === 'file';
+                var isFullWidth = field.fullWidth === true || (field.fullWidth !== false && defaultFullWidth);
+                if (isFullWidth) itemClasses.push('hwaq-popup-span-2');
                 if (field.itemClass) itemClasses.push(field.itemClass);
                 if (itemClasses.length) itemAttrs['class'] = $.trim((itemAttrs['class'] || '') + ' ' + itemClasses.join(' '));
                 var itemAttrHtml = buildAttrs(itemAttrs);
                 var labelHtml = field.label ? '<label>' + (field.required ? '<em>*</em>' : '') + escapeHtml(field.label) + ':</label>' : '';
                 var value = field.value == null ? '' : field.value;
-                var controlHtml = tag === 'textarea' ? '<textarea' + (attrHtml ? ' ' + attrHtml : '') + '>' + escapeHtml(value) + '</textarea>' : '<input' + (attrHtml ? ' ' + attrHtml : '') + ' value="' + escapeAttr(value) + '">';
+                var controlHtml = '';
+                if (fieldType === 'captcha') {
+                    var captchaInputName = field.name || 'vertify';
+                    var captchaImageId = field.imageId || 'imgVerify';
+                    var captchaImageSrc = field.imageSrc || '/Api/contact/vertify.html';
+                    var captchaRefreshBase = field.refreshUrl || '/Api/contact/vertify/';
+                    var captchaRefreshFn = field.refreshFunction || 'hwaqRefreshVerify';
+                    inputAttrs.type = 'text';
+                    inputAttrs.name = captchaInputName;
+                    inputAttrs.placeholder = field.placeholder || field.label || '*验证码';
+                    inputAttrs['aria-required'] = field.required === false ? 'false' : 'true';
+                    inputAttrs['aria-invalid'] = 'false';
+                    inputAttrs.autocomplete = 'off';
+                    if (field.required !== false) inputAttrs.required = true;
+                    if (field.fullWidth !== false) itemClasses.push('hwaq-popup-span-2');
+                    attrHtml = buildAttrs(inputAttrs);
+                    controlHtml = '<div class="hwaq-popup-captcha"><input' + (attrHtml ? ' ' + attrHtml : '') + '><img src="' + escapeAttr(captchaImageSrc) + '" class="chicuele" id="' + escapeAttr(captchaImageId) + '" data-refresh-url="' + escapeAttr(captchaRefreshBase) + '" alt="验证码" title="点击刷新验证码" onclick="' + escapeAttr(captchaRefreshFn) + '(this)" style="cursor:pointer"></div>';
+                } else if (tag === 'textarea') {
+                    controlHtml = '<textarea' + (attrHtml ? ' ' + attrHtml : '') + '>' + escapeHtml(value) + '</textarea>';
+                } else if (tag === 'select') {
+                    var options = field.options || [];
+                    var selectPlaceholder = field.placeholder != null ? field.placeholder : getLangText('popUps', 'selectPlaceholder', '');
+                    var optionHtml = '<option value=""' + (value === '' ? ' selected' : '') + '>' + escapeHtml(selectPlaceholder) + '</option>';
+                    $.each(options, function (optionIndex, option) {
+                        if (option == null) return;
+                        var optionValue = typeof option === 'object' ? (option.value == null ? option.label : option.value) : option;
+                        var optionLabel = typeof option === 'object' ? (option.label == null ? optionValue : option.label) : option;
+                        var selected = typeof option === 'object' && option.selected === true || String(optionValue) === String(value);
+                        optionHtml += '<option value="' + escapeAttr(optionValue) + '"' + (selected ? ' selected' : '') + (typeof option === 'object' && option.disabled ? ' disabled' : '') + '>' + escapeHtml(optionLabel) + '</option>';
+                    });
+                    var selectedLabel = selectPlaceholder;
+                    var customOptionHtml = '';
+                    $.each(options, function (optionIndex, option) {
+                        if (option == null) return;
+                        var optionValue = typeof option === 'object' ? (option.value == null ? option.label : option.value) : option;
+                        var optionLabel = typeof option === 'object' ? (option.label == null ? optionValue : option.label) : option;
+                        var selected = typeof option === 'object' && option.selected === true || String(optionValue) === String(value);
+                        if (selected) selectedLabel = optionLabel;
+                        customOptionHtml += '<button type="button" class="hwaq-popup-select-option' + (selected ? ' is-selected' : '') + '" role="option" aria-selected="' + (selected ? 'true' : 'false') + '" data-value="' + escapeAttr(optionValue) + '"' + (typeof option === 'object' && option.disabled ? ' disabled' : '') + '>' + escapeHtml(optionLabel) + '</button>';
+                    });
+                    var nativeSelect = '<select class="hwaq-popup-native-select"' + (attrHtml ? ' ' + attrHtml : '') + '>' + optionHtml + '</select>';
+                    controlHtml = '<div class="hwaq-popup-select">' + nativeSelect + '<button type="button" class="hwaq-popup-select-trigger" aria-haspopup="listbox" aria-expanded="false"><span class="hwaq-popup-select-value' + (selectedLabel === selectPlaceholder ? ' is-placeholder' : '') + '">' + escapeHtml(selectedLabel) + '</span><i class="hwaq-popup-select-arrow"></i></button><div class="hwaq-popup-select-menu" role="listbox">' + customOptionHtml + '</div></div>';
+                } else if (fieldType === 'hidden') {
+                    controlHtml = '<input' + (attrHtml ? ' ' + attrHtml : '') + ' value="' + escapeAttr(value) + '">';
+                } else if (fieldType === 'file') {
+                    // 原生 file input 保留为真实表单控件，外层提供点击选择和拖拽上传界面。
+                    var fileInputAttrs = $.extend({}, inputAttrs);
+                    fileInputAttrs['class'] = $.trim((fileInputAttrs['class'] || '') + ' hwaq-popup-file-input');
+                    attrHtml = buildAttrs(fileInputAttrs);
+                    controlHtml = '<div class="hwaq-popup-file-drop" tabindex="0" role="button" aria-label="' + escapeAttr(getLangText('popUps', 'fileUploadAriaLabel', '')) + '">' +
+                        '<input' + (attrHtml ? ' ' + attrHtml : '') + '>' +
+                        '<span class="hwaq-popup-file-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-5 5 5-5 5 5"></path><path d="M20 16.5v2A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5v-2"></path></svg></span>' +
+                        '<span class="hwaq-popup-file-title">' + escapeHtml(getLangText('popUps', 'fileUploadTitle', '')) + '</span>' +
+                        '<span class="hwaq-popup-file-subtitle">' + escapeHtml(getLangText('popUps', 'fileUploadSubtitle', '')) + '</span>' +
+                        '<span class="hwaq-popup-file-names" aria-live="polite"></span>' +
+                        '</div>';
+                    if (field.help) controlHtml += '<small class="hwaq-popup-field-help">' + escapeHtml(field.help) + '</small>';
+                } else if (fieldType === 'checkbox' || fieldType === 'radio') {
+                    inputAttrs.checked = field.checked === true || String(value) === String(inputAttrs.value || '1');
+                    controlHtml = '<input' + (attrHtml ? ' ' + attrHtml : '') + ' value="' + escapeAttr(value === '' ? (field.defaultValue == null ? '1' : field.defaultValue) : value) + '">';
+                } else {
+                    controlHtml = '<input' + (attrHtml ? ' ' + attrHtml : '') + ' value="' + escapeAttr(value) + '">';
+                }
                 return '<li' + (itemAttrHtml ? ' ' + itemAttrHtml : '') + '>' + labelHtml + controlHtml + '</li>';
             }
 
@@ -1214,13 +1463,26 @@ $(document).ready(function () {
                 return '<input type="hidden" name="' + escapeAttr(field.name) + '" value="' + escapeAttr(field.value == null ? '' : field.value) + '">';
             }).join('');
             var listHtml = $.map(fields, renderField).join('');
-            var submitHtml = config.submitHtml || '<li class="hwaq-popup-submit hwaq-popup-span-2"><input type="submit" value="' + escapeAttr(lang.send) + '"></li>';
-            var eyebrowText = Object.prototype.hasOwnProperty.call(config, 'eyebrow') ? config.eyebrow : lang.eyebrow;
-            var descText = Object.prototype.hasOwnProperty.call(config, 'description') ? config.description : lang.description || '';
-            var eyebrowHtml = eyebrowText ? '<span class="hwaq-popup-eyebrow">' + escapeHtml(eyebrowText) + '</span>' : '';
-            var descHtml = descText ? '<p class="hwaq-popup-desc">' + escapeHtml(descText) + '</p>' : '';
-            var css = '<style type="text/css" id="Pop_Ups_css">#pups_from_mask{position:fixed;inset:0;background:rgba(15,23,42,.42);backdrop-filter:blur(6px);z-index:23;display:none}#pups_from{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);max-height:calc(100vh - 36px);overflow:auto;z-index:24;background:#fff;border:1px solid rgba(148,163,184,.22);box-shadow:0 32px 90px rgba(15,23,42,.24);border-radius:18px}#pups_from::-webkit-scrollbar{width:8px}#pups_from::-webkit-scrollbar-thumb{background:rgba(100,116,139,.35);border-radius:999px}#pups_from .hwaq-popup-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:24px;padding-right:42px}#pups_from .hwaq-popup-copy{min-width:0}#pups_from .hwaq-popup-eyebrow{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;background:rgba(15,23,42,.06);color:#0f172a;font-size:13px;font-weight:700;line-height:1;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}#pups_from h4{margin:0;font-size:32px;line-height:1.1;font-weight:700;color:#0f172a}#pups_from .hwaq-popup-desc{margin:12px 0 0;font-size:15px;line-height:1.75;color:#475569;max-width:560px}#pups_from form{margin:0}#pups_from form ul{list-style:none;margin:0;padding:0;display:grid;gap:14px 18px}#pups_from form ul li{margin:0;position:relative}#pups_from form ul li label{display:block;margin-bottom:9px;font-size:13px;font-weight:600;color:#334155;line-height:1.4}#pups_from form ul li label em{color:#ef4444;margin-right:3px}#pups_from form ul li input,#pups_from form ul li textarea,#pups_from form ul li select{width:100%;border:1px solid #dbe2ea;background:#fff;color:#0f172a;border-radius:12px;transition:border-color .2s,box-shadow .2s,background .2s;font-size:15px;line-height:1.5;outline:none}#pups_from form ul li input,#pups_from form ul li select{min-height:52px;padding:13px 16px}#pups_from form ul li textarea{min-height:136px;padding:14px 16px;resize:vertical}#pups_from form ul li input:focus,#pups_from form ul li textarea:focus,#pups_from form ul li select:focus{border-color:var(--color);box-shadow:0 0 0 4px rgba(15,23,42,.06)}#pups_from .hwaq-popup-span-2{grid-column:1/-1}#pups_from .hwaq-popup-submit{padding-top:6px}#pups_from .hwaq-popup-submit input[type="submit"],#pups_from .hwaq-popup-submit button{width:auto;min-width:180px;min-height:54px;padding:0 32px;border:0;border-radius:999px;background:var(--color);color:#fff;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 16px 32px rgba(15,23,42,.18);transition:transform .2s,opacity .2s,box-shadow .2s}#pups_from .hwaq-popup-submit input[type="submit"]:hover,#pups_from .hwaq-popup-submit button:hover{opacity:.96;transform:translateY(-1px);box-shadow:0 20px 36px rgba(15,23,42,.22)}#pups_from i.close{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:999px;background:rgba(15,23,42,.06);cursor:pointer;transition:background .2s,transform .2s}#pups_from i.close:after,#pups_from i.close:before{content:\"\";position:absolute;top:50%;left:50%;width:16px;height:2px;margin:-1px 0 0 -8px;background:#0f172a;transition:background .2s,transform .2s}#pups_from i.close:before{transform:rotate(45deg)}#pups_from i.close:after{transform:rotate(-45deg)}#pups_from i.close:hover{background:var(--color);transform:rotate(90deg)}#pups_from i.close:hover:after,#pups_from i.close:hover:before{background:#fff}#pups_from.hwaq-popup--compact{width:560px;max-width:calc(100vw - 28px);padding:28px 26px 24px}#pups_from.hwaq-popup--compact form ul{grid-template-columns:1fr}#pups_from.hwaq-popup--compact h4{font-size:28px}#pups_from.hwaq-popup--compact .hwaq-popup-eyebrow{font-size:12px}#pups_from.hwaq-popup--compact .hwaq-popup-desc{font-size:14px;line-height:1.65}#pups_from.hwaq-popup--compact form ul li input,#pups_from.hwaq-popup--compact form ul li select{min-height:48px;padding:12px 14px}#pups_from.hwaq-popup--compact form ul li textarea{min-height:110px;padding:12px 14px}#pups_from.hwaq-popup--grand{width:860px;max-width:calc(100vw - 48px);padding:42px 44px 38px;background:linear-gradient(180deg,#ffffff 0%,#f8fafc 100%)}#pups_from.hwaq-popup--grand .hwaq-popup-head{margin-bottom:32px;gap:24px}#pups_from.hwaq-popup--grand form ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}#pups_from.hwaq-popup--grand form ul li label{font-size:14px;margin-bottom:10px}#pups_from.hwaq-popup--grand form ul li input,#pups_from.hwaq-popup--grand form ul li select{min-height:60px;padding:16px 18px;font-size:16px}#pups_from.hwaq-popup--grand form ul li textarea{min-height:170px;padding:16px 18px;font-size:16px}#pups_from.hwaq-popup--grand .hwaq-popup-submit input[type=\"submit\"],#pups_from.hwaq-popup--grand .hwaq-popup-submit button{min-width:220px;min-height:58px;font-size:16px}#Pop_UpsBtn{width:60px;height:60px;line-height:60px;text-align:center;position:fixed;border-radius:999px;background:var(--color);color:#fff;right:2%;bottom:5%;font-size:24px;box-shadow:0 18px 34px rgba(15,23,42,.25);cursor:pointer;transition:transform .2s,box-shadow .2s;z-index:22}#Pop_UpsBtn:hover{transform:translateY(-2px);box-shadow:0 24px 40px rgba(15,23,42,.3)}@media screen and (max-width:760px){#pups_from,#pups_from.hwaq-popup--grand,#pups_from.hwaq-popup--compact{width:100%;max-width:calc(100vw - 20px);padding:20px 18px 18px;border-radius:16px}#pups_from .hwaq-popup-head{margin-bottom:18px;padding-right:34px}#pups_from .hwaq-popup-eyebrow,#pups_from.hwaq-popup--grand .hwaq-popup-eyebrow,#pups_from.hwaq-popup--compact .hwaq-popup-eyebrow{font-size:12px;padding:6px 12px;margin-bottom:12px}#pups_from h4,#pups_from.hwaq-popup--grand h4,#pups_from.hwaq-popup--compact h4{font-size:24px;line-height:1.15}#pups_from .hwaq-popup-desc,#pups_from.hwaq-popup--grand .hwaq-popup-desc,#pups_from.hwaq-popup--compact .hwaq-popup-desc{font-size:14px;line-height:1.6}#pups_from form ul,#pups_from.hwaq-popup--grand form ul,#pups_from.hwaq-popup--compact form ul{grid-template-columns:1fr;gap:12px}#pups_from .hwaq-popup-submit input[type=\"submit\"],#pups_from .hwaq-popup-submit button{width:100%;min-width:0}#pups_from i.close{top:14px;right:14px;width:34px;height:34px}}</style>';
-            var html = '<div id="pups_from_mask" hidden></div><div id="pups_from" class="hwaq-popup--' + escapeAttr(popupTheme) + '" hidden><div class="hwaq-popup-head"><div class="hwaq-popup-copy">' + eyebrowHtml + '<h4>' + escapeHtml(lang.title) + '</h4>' + descHtml + '</div><i class="close" aria-label="' + escapeAttr(lang.close || getLangText('common', 'close', '')) + '"></i></div><form onsubmit="return false;">' + hiddenHtml + '<ul>' + listHtml + submitHtml + '</ul></form></div>';
+            var submitHtml = config.submitHtml || (config.contentOverrides && config.contentOverrides.submitHtml) || '<li class="hwaq-popup-submit hwaq-popup-span-2"><input type="submit" value="' + escapeAttr(lang.send) + '"></li>';
+            var contentOverrides = config.contentOverrides || config.content || {};
+            var popupTitle = Object.prototype.hasOwnProperty.call(config, 'title') ? config.title : (Object.prototype.hasOwnProperty.call(contentOverrides, 'title') ? contentOverrides.title : lang.title);
+            var eyebrowText = Object.prototype.hasOwnProperty.call(config, 'eyebrow') ? config.eyebrow : (Object.prototype.hasOwnProperty.call(contentOverrides, 'eyebrow') ? contentOverrides.eyebrow : lang.eyebrow);
+            var descText = Object.prototype.hasOwnProperty.call(config, 'description') ? config.description : (Object.prototype.hasOwnProperty.call(contentOverrides, 'description') ? contentOverrides.description : lang.description || '');
+            var eyebrowHtml = eyebrowText ? '<span class="hwaq-popup-eyebrow">' + (config.rawEyebrow === true || contentOverrides.rawEyebrow === true ? eyebrowText : escapeHtml(eyebrowText)) + '</span>' : '';
+            var descHtml = descText ? '<p class="hwaq-popup-desc">' + (config.rawDescription === true || contentOverrides.rawDescription === true ? descText : escapeHtml(descText)) + '</p>' : '';
+            if (contentOverrides.eyebrowHtml != null) eyebrowHtml = contentOverrides.eyebrowHtml;
+            if (contentOverrides.descriptionHtml != null) descHtml = contentOverrides.descriptionHtml;
+            var titleHtml = contentOverrides.titleHtml != null ? contentOverrides.titleHtml : '<h4>' + (contentOverrides.rawTitle === true ? popupTitle : escapeHtml(popupTitle)) + '</h4>';
+            var headHtml = config.headHtml || contentOverrides.headHtml || '';
+            var beforeFormHtml = config.beforeFormHtml || contentOverrides.beforeFormHtml || '';
+            var afterFormHtml = config.afterFormHtml || contentOverrides.afterFormHtml || '';
+            var beforeFieldsHtml = config.beforeFieldsHtml || contentOverrides.beforeFieldsHtml || '';
+            var afterFieldsHtml = config.afterFieldsHtml || contentOverrides.afterFieldsHtml || '';
+            var css = '<style type="text/css" id="Pop_Ups_css">#pups_from_mask{position:fixed;inset:0;background:rgba(15,23,42,.42);backdrop-filter:blur(6px);z-index:23;display:none}#pups_from{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);max-height:calc(100vh - 36px);overflow:auto;z-index:24;background:#fff;border:1px solid rgba(148,163,184,.22);box-shadow:0 32px 90px rgba(15,23,42,.24);border-radius:18px}#pups_from::-webkit-scrollbar{width:8px}#pups_from::-webkit-scrollbar-thumb{background:rgba(100,116,139,.35);border-radius:999px}#pups_from .hwaq-popup-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:24px;padding-right:42px}#pups_from .hwaq-popup-copy{min-width:0}#pups_from .hwaq-popup-eyebrow{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;background:rgba(15,23,42,.06);color:#0f172a;font-size:13px;font-weight:700;line-height:1;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}#pups_from h4{margin:0;font-size:32px;line-height:1.1;font-weight:700;color:#0f172a}#pups_from .hwaq-popup-desc{margin:12px 0 0;font-size:15px;line-height:1.75;color:#475569;max-width:560px}#pups_from form{margin:0}#pups_from form ul{list-style:none;margin:0;padding:0;display:grid;gap:14px 18px}#pups_from form ul li{margin:0;position:relative}#pups_from form ul li label{display:block;margin-bottom:9px;font-size:13px;font-weight:600;color:#334155;line-height:1.4}#pups_from form ul li label em{color:#ef4444;margin-right:3px}#pups_from form ul li input,#pups_from form ul li textarea,#pups_from form ul li select{width:100%;border:1px solid #dbe2ea;background:#fff;color:#0f172a;border-radius:12px;transition:border-color .2s,box-shadow .2s,background .2s;font-size:15px;line-height:1.5;outline:none}#pups_from form ul li input,#pups_from form ul li select{min-height:52px;padding:13px 16px}#pups_from form ul li textarea{min-height:136px;padding:14px 16px;resize:vertical}#pups_from form ul li input[type=\"file\"]{padding:10px 12px;min-height:48px}#pups_from form ul li .hwaq-popup-field-help{display:block;margin-top:7px;color:#64748b;font-size:12px;line-height:1.5}#pups_from .hwaq-popup-captcha{display:flex;gap:10px;align-items:center}#pups_from .hwaq-popup-captcha input{flex:1;min-width:0}#pups_from .hwaq-popup-captcha img{height:52px;max-width:145px;object-fit:contain;border:1px solid #dbe2ea;border-radius:8px}@media screen and (max-width:760px){#pups_from .hwaq-popup-captcha img{height:48px;max-width:120px}}#pups_from form ul li input:focus,#pups_from form ul li textarea:focus,#pups_from form ul li select:focus{border-color:var(--color);box-shadow:0 0 0 4px rgba(15,23,42,.06)}#pups_from .hwaq-popup-span-2{grid-column:1/-1}#pups_from .hwaq-popup-submit{padding-top:6px}#pups_from .hwaq-popup-submit input[type="submit"],#pups_from .hwaq-popup-submit button{width:auto;min-width:180px;min-height:54px;padding:0 32px;border:0;border-radius:999px;background:var(--color);color:#fff;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 16px 32px rgba(15,23,42,.18);transition:transform .2s,opacity .2s,box-shadow .2s}#pups_from .hwaq-popup-submit input[type="submit"]:hover,#pups_from .hwaq-popup-submit button:hover{opacity:.96;transform:translateY(-1px);box-shadow:0 20px 36px rgba(15,23,42,.22)}#pups_from i.close{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:999px;background:rgba(15,23,42,.06);cursor:pointer;transition:background .2s,transform .2s}#pups_from i.close:after,#pups_from i.close:before{content:\"\";position:absolute;top:50%;left:50%;width:16px;height:2px;margin:-1px 0 0 -8px;background:#0f172a;transition:background .2s,transform .2s}#pups_from i.close:before{transform:rotate(45deg)}#pups_from i.close:after{transform:rotate(-45deg)}#pups_from i.close:hover{background:var(--color);transform:rotate(90deg)}#pups_from i.close:hover:after,#pups_from i.close:hover:before{background:#fff}#pups_from.hwaq-popup--compact{width:560px;max-width:calc(100vw - 28px);padding:28px 26px 24px}#pups_from.hwaq-popup--compact form ul{grid-template-columns:1fr}#pups_from.hwaq-popup--compact h4{font-size:28px}#pups_from.hwaq-popup--compact .hwaq-popup-eyebrow{font-size:12px}#pups_from.hwaq-popup--compact .hwaq-popup-desc{font-size:14px;line-height:1.65}#pups_from.hwaq-popup--compact form ul li input,#pups_from.hwaq-popup--compact form ul li select{min-height:48px;padding:12px 14px}#pups_from.hwaq-popup--compact form ul li textarea{min-height:110px;padding:12px 14px}#pups_from.hwaq-popup--grand{width:860px;max-width:calc(100vw - 48px);padding:42px 44px 38px;background:linear-gradient(180deg,#ffffff 0%,#f8fafc 100%)}#pups_from.hwaq-popup--grand .hwaq-popup-head{margin-bottom:32px;gap:24px}#pups_from.hwaq-popup--grand form ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}#pups_from.hwaq-popup--grand form ul li label{font-size:14px;margin-bottom:10px}#pups_from.hwaq-popup--grand form ul li input,#pups_from.hwaq-popup--grand form ul li select{min-height:60px;padding:16px 18px;font-size:16px}#pups_from.hwaq-popup--grand form ul li textarea{min-height:170px;padding:16px 18px;font-size:16px}#pups_from.hwaq-popup--grand .hwaq-popup-submit input[type=\"submit\"],#pups_from.hwaq-popup--grand .hwaq-popup-submit button{min-width:220px;min-height:58px;font-size:16px}#Pop_UpsBtn{width:60px;height:60px;line-height:60px;text-align:center;position:fixed;border-radius:999px;background:var(--color);color:#fff;right:2%;bottom:5%;font-size:24px;box-shadow:0 18px 34px rgba(15,23,42,.25);cursor:pointer;transition:transform .2s,box-shadow .2s;z-index:22}#Pop_UpsBtn:hover{transform:translateY(-2px);box-shadow:0 24px 40px rgba(15,23,42,.3)}@media screen and (max-width:760px){#pups_from,#pups_from.hwaq-popup--grand,#pups_from.hwaq-popup--compact{width:100%;max-width:calc(100vw - 20px);padding:20px 18px 18px;border-radius:16px}#pups_from .hwaq-popup-head{margin-bottom:18px;padding-right:34px}#pups_from .hwaq-popup-eyebrow,#pups_from.hwaq-popup--grand .hwaq-popup-eyebrow,#pups_from.hwaq-popup--compact .hwaq-popup-eyebrow{font-size:12px;padding:6px 12px;margin-bottom:12px}#pups_from h4,#pups_from.hwaq-popup--grand h4,#pups_from.hwaq-popup--compact h4{font-size:24px;line-height:1.15}#pups_from .hwaq-popup-desc,#pups_from.hwaq-popup--grand .hwaq-popup-desc,#pups_from.hwaq-popup--compact .hwaq-popup-desc{font-size:14px;line-height:1.6}#pups_from form ul,#pups_from.hwaq-popup--grand form ul,#pups_from.hwaq-popup--compact form ul{grid-template-columns:1fr;gap:12px}#pups_from .hwaq-popup-submit input[type=\"submit\"],#pups_from .hwaq-popup-submit button{width:100%;min-width:0}#pups_from i.close{top:14px;right:14px;width:34px;height:34px}}#pups_from .hwaq-popup-select{position:relative;width:100%;min-width:0}#pups_from .hwaq-popup-native-select{position:absolute!important;left:0!important;top:0!important;width:100%!important;height:100%!important;opacity:0!important;pointer-events:none!important;z-index:-1!important}#pups_from .hwaq-popup-select-trigger{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:52px;padding:13px 16px;border:1px solid #dbe2ea;border-radius:12px;background:#fff;color:#0f172a;text-align:left;font:inherit;font-size:15px;line-height:1.5;cursor:pointer;transition:border-color .2s,box-shadow .2s,background .2s}#pups_from .hwaq-popup-select-trigger:hover,#pups_from .hwaq-popup-select.is-open .hwaq-popup-select-trigger{border-color:var(--color);box-shadow:0 0 0 4px rgba(15,23,42,.055)}#pups_from .hwaq-popup-select-value.is-placeholder{color:#94a3b8}#pups_from .hwaq-popup-select-arrow{width:9px;height:9px;flex:0 0 9px;border-right:2px solid #64748b;border-bottom:2px solid #64748b;transform:rotate(45deg) translateY(-2px);transition:transform .2s,border-color .2s}#pups_from .hwaq-popup-select.is-open .hwaq-popup-select-arrow{transform:rotate(225deg) translate(-1px,-1px);border-color:var(--color)}#pups_from .hwaq-popup-select-menu{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:30;display:none;max-height:240px;overflow:auto;padding:6px;border:1px solid rgba(148,163,184,.25);border-radius:13px;background:#fff;box-shadow:0 16px 38px rgba(15,23,42,.16)}#pups_from .hwaq-popup-select.is-open .hwaq-popup-select-menu{display:block;animation:hwaqSelectIn .16s ease-out}#pups_from .hwaq-popup-select-option{display:block;width:100%;padding:11px 13px;border:0;border-radius:8px;background:transparent;color:#334155;text-align:left;font:inherit;font-size:14px;line-height:1.45;cursor:pointer;transition:background .15s,color .15s}#pups_from .hwaq-popup-select-option:hover,#pups_from .hwaq-popup-select-option.is-selected{background:rgba(15,23,42,.06);color:var(--color)}#pups_from .hwaq-popup-select-option:disabled{opacity:.4;cursor:not-allowed}#pups_from .hwaq-popup-select-menu::-webkit-scrollbar{width:6px}#pups_from .hwaq-popup-select-menu::-webkit-scrollbar-thumb{background:rgba(100,116,139,.35);border-radius:99px}@keyframes hwaqSelectIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}#pups_from.hwaq-popup--grand form ul li .hwaq-popup-select-trigger{min-height:60px;padding:16px 18px;font-size:16px}#pups_from.hwaq-popup--compact form ul li .hwaq-popup-select-trigger{min-height:48px;padding:12px 14px}@media screen and (max-width:760px){#pups_from form ul li .hwaq-popup-select-trigger{min-height:48px;padding:12px 14px}}#pups_from .hwaq-popup-file-drop{position:relative;display:flex;min-height:132px;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:20px;border:1.5px dashed #cbd5e1;border-radius:14px;background:#f8fafc;color:#64748b;text-align:center;cursor:pointer;overflow:hidden;transition:border-color .2s,background .2s,box-shadow .2s}#pups_from .hwaq-popup-file-drop:hover,#pups_from .hwaq-popup-file-drop:focus{border-color:var(--color);background:#f8fafc;outline:none;box-shadow:0 0 0 4px rgba(15,23,42,.055)}#pups_from .hwaq-popup-file-drop.is-dragover{border-color:var(--color);border-style:solid;background:rgba(15,23,42,.045);box-shadow:0 0 0 4px rgba(15,23,42,.06)}#pups_from .hwaq-popup-file-input{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;padding:0!important;opacity:0!important;cursor:pointer;z-index:2}#pups_from .hwaq-popup-file-icon{display:flex;align-items:center;justify-content:center;color:var(--color)}#pups_from .hwaq-popup-file-title{color:#334155;font-size:14px;font-weight:700;line-height:1.5}#pups_from .hwaq-popup-file-subtitle{color:#94a3b8;font-size:12px;line-height:1.4}#pups_from .hwaq-popup-file-names{display:none;max-width:100%;color:#475569;font-size:12px;line-height:1.5;overflow-wrap:anywhere}#pups_from .hwaq-popup-file-drop.has-files .hwaq-popup-file-names{display:block}#pups_from .hwaq-popup-file-drop.has-files .hwaq-popup-file-subtitle{display:none}#pups_from.hwaq-popup--grand form ul li .hwaq-popup-file-drop{min-height:148px}#pups_from.hwaq-popup--compact form ul li .hwaq-popup-file-drop{min-height:118px}@media screen and (max-width:760px){#pups_from .hwaq-popup-file-drop{min-height:116px;padding:16px}}</style>';
+            var closeHtml = contentOverrides.closeHtml != null ? contentOverrides.closeHtml : '<i class="close" aria-label="' + escapeAttr(lang.close || getLangText('common', 'close', '')) + '"></i>';
+            var fieldsHtml = contentOverrides.fieldsHtml != null ? contentOverrides.fieldsHtml : listHtml;
+            var popupInnerHtml = headHtml + '<div class="hwaq-popup-head"><div class="hwaq-popup-copy">' + eyebrowHtml + titleHtml + descHtml + '</div>' + closeHtml + '</div>' + beforeFormHtml + '<form onsubmit="return false;"' + buildAttrs(config.formAttrs || contentOverrides.formAttrs || {}) + '>' + hiddenHtml + beforeFieldsHtml + '<ul>' + fieldsHtml + afterFieldsHtml + submitHtml + '</ul></form>' + afterFormHtml;
+            var html = '<div id="pups_from_mask" hidden></div><div id="pups_from" class="hwaq-popup--' + escapeAttr(popupTheme) + '" hidden>' + (contentOverrides.popupInnerHtml != null ? contentOverrides.popupInnerHtml : popupInnerHtml) + '</div>';
             var btn = config.buttonHtml || '<div id="Pop_UpsBtn"><i class="iconfont iconfont-xinxi"></i></div>';
             var modelForm = false;
             var modelUrl = '';
@@ -1250,6 +1512,7 @@ $(document).ready(function () {
             }
 
             function close() {
+                root().find('.hwaq-popup-select').removeClass('is-open').find('.hwaq-popup-select-trigger').attr('aria-expanded', 'false');
                 root().add(mask()).stop().fadeOut(180);
                 return api;
             }
@@ -1293,11 +1556,116 @@ $(document).ready(function () {
             };
 
             var popSelector = config.trigger || (obj && obj.selector ? obj.selector : '#Pop_UpsBtn');
+
+            // 自定义下拉：保留原生 select 作为真实表单控件，负责校验和提交。
+            $(document).on('click.hwaqPopUps', '#pups_from .hwaq-popup-select-trigger', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                var $wrap = $(this).closest('.hwaq-popup-select');
+                var willOpen = !$wrap.hasClass('is-open');
+                $('#pups_from .hwaq-popup-select').not($wrap).removeClass('is-open').find('.hwaq-popup-select-trigger').attr('aria-expanded', 'false');
+                $wrap.toggleClass('is-open', willOpen);
+                $(this).attr('aria-expanded', willOpen ? 'true' : 'false');
+            });
+            $(document).on('click.hwaqPopUps', '#pups_from .hwaq-popup-select-option:not(:disabled)', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                var $option = $(this);
+                var $wrap = $option.closest('.hwaq-popup-select');
+                var $select = $wrap.find('select.hwaq-popup-native-select');
+                var selectedValue = String($option.attr('data-value'));
+                $select.val(selectedValue).trigger('change');
+                $wrap.find('.hwaq-popup-select-value').text($option.text()).removeClass('is-placeholder');
+                $wrap.find('.hwaq-popup-select-option').removeClass('is-selected').attr('aria-selected', 'false');
+                $option.addClass('is-selected').attr('aria-selected', 'true');
+                $wrap.removeClass('is-open').find('.hwaq-popup-select-trigger').attr('aria-expanded', 'false');
+            });
+            $(document).on('change.hwaqPopUps', '#pups_from select.hwaq-popup-native-select', function () {
+                var $select = $(this);
+                var $wrap = $select.closest('.hwaq-popup-select');
+                var value = $select.val();
+                var $selected = $wrap.find('.hwaq-popup-select-option').filter(function () {
+                    return String($(this).attr('data-value')) === String(value);
+                }).first();
+                if ($selected.length) {
+                    $wrap.find('.hwaq-popup-select-value').text($selected.text()).removeClass('is-placeholder');
+                    $wrap.find('.hwaq-popup-select-option').removeClass('is-selected').attr('aria-selected', 'false');
+                    $selected.addClass('is-selected').attr('aria-selected', 'true');
+                } else {
+                    $wrap.find('.hwaq-popup-select-value').text('').addClass('is-placeholder');
+                }
+            });
+
+            // 文件上传区域：点击选择文件，支持拖拽；最终仍写入原生 input，表单提交方式不变。
+            function updatePopupFileNames(input) {
+                var $drop = $(input).closest('.hwaq-popup-file-drop');
+                var files = input.files || [];
+                var names = [];
+                for (var i = 0; i < files.length; i++) names.push(files[i].name);
+                $drop.toggleClass('has-files', names.length > 0);
+                $drop.find('.hwaq-popup-file-names').text(names.join(getLangText('popUps', 'fileNameSeparator', ', ')));
+            }
+            $(document).on('change.hwaqPopUps', '#pups_from input.hwaq-popup-file-input', function () {
+                updatePopupFileNames(this);
+            });
+            $(document).on('dragenter.hwaqPopUps dragover.hwaqPopUps', '#pups_from .hwaq-popup-file-drop', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                $(this).addClass('is-dragover');
+            });
+            $(document).on('dragleave.hwaqPopUps', '#pups_from .hwaq-popup-file-drop', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                if (e.target === this || !$.contains(this, e.relatedTarget)) $(this).removeClass('is-dragover');
+            });
+            $(document).on('drop.hwaqPopUps', '#pups_from .hwaq-popup-file-drop', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                var $drop = $(this).removeClass('is-dragover');
+                var input = $drop.find('input.hwaq-popup-file-input')[0];
+                var files = e.originalEvent.dataTransfer && e.originalEvent.dataTransfer.files;
+                if (!input || !files || !files.length) return;
+                try {
+                    var transfer = new DataTransfer();
+                    for (var i = 0; i < files.length; i++) transfer.items.add(files[i]);
+                    input.files = transfer.files;
+                    $(input).trigger('change');
+                } catch (err) {
+                    // 不支持 DataTransfer 文件赋值的旧浏览器仍可点击控件选择文件。
+                }
+            });
+            $(document).on('keydown.hwaqPopUps', '#pups_from .hwaq-popup-file-drop', function (e) {
+                if (e.key === 'Enter' || e.key === ' ' || e.keyCode === 13 || e.keyCode === 32) {
+                    e.preventDefault();
+                    $(this).find('input.hwaq-popup-file-input').trigger('click');
+                }
+            });
+
+            $(document).on('click.hwaqPopUps', function (e) {
+                if (!$(e.target).closest('#pups_from .hwaq-popup-select').length) {
+                    $('#pups_from .hwaq-popup-select').removeClass('is-open').find('.hwaq-popup-select-trigger').attr('aria-expanded', 'false');
+                }
+            });
+            $(document).on('keyup.hwaqPopUps', function (e) {
+                if (e.key === 'Escape' || e.keyCode === 27) {
+                    $('#pups_from .hwaq-popup-select').removeClass('is-open').find('.hwaq-popup-select-trigger').attr('aria-expanded', 'false');
+                }
+            });
+
             $(document).on('click.hwaqPopUps', popSelector, function (e) {
                 if (model && !modelForm) {
+                    var $trigger = $(this);
+                    // 下载地址优先级：触发元素 data-download-url > 元素 href > 全局 downloadUrl。
+                    // 同时兼容点击容器内的 a 链接，以及 data-download 写法。
+                    modelUrl = $trigger.attr('data-download-url') ||
+                        $trigger.attr('data-download') ||
+                        $trigger.attr('href') ||
+                        $trigger.find('a').first().attr('data-download-url') ||
+                        $trigger.find('a').first().attr('data-download') ||
+                        $trigger.find('a').first().attr('href') ||
+                        config.downloadUrl || config.downloadURL || '';
                     e.preventDefault();
                     e.stopPropagation();
-                    modelUrl = $(this).attr('href') || $(this).find('a').attr('href') || '';
                 }
                 if (!modelForm) open();
             });
@@ -1307,44 +1675,30 @@ $(document).ready(function () {
             mask().on('click.hwaqPopUps', function () {
                 close();
             });
-            form().find('input[type=submit]').on('click.hwaqPopUps', function () {
-                if (window.layer && layer.load) layer.load(0, { shade: 0.1, shadeClose: false });
-                var submitData = new FormData(form()[0]);
-                if (typeof config.beforeSubmit === 'function') {
-                    var beforeResult = config.beforeSubmit(readFormData(), api);
-                    if (beforeResult === false) {
-                        closeLayerAll();
-                        return false;
-                    }
-                    if (beforeResult != null) submitData = beforeResult;
+            form().off('submit.hwaqPopUps').on('submit.hwaqPopUps', function () {
+                var formEl = form()[0];
+                if (formEl && formEl.checkValidity && !formEl.checkValidity()) {
+                    if (formEl.reportValidity) formEl.reportValidity();
+                    return false;
                 }
-                $.ajax({
-                    type: config.method || 'post',
-                    url: config.url || '/Api/contact/submit/uid/1.html',
-                    data: submitData,
-                    processData:false,
-                    contentType:false,
-                    dataType: config.dataType || 'json',
-                    success: function success(data) {
-                        closeLayerAll();
-                        if (data.status == 200) {
-                            layerMsg(data.result, { icon: 1, time: 4000 });
-                            if (typeof config.onSuccess === 'function') config.onSuccess(data, api);
-                            if (model && !modelForm && modelUrl) {
-                                modelForm = true;
-                                close();
-                                var a = document.createElement('a');
-                                a.setAttribute('href', modelUrl);
-                                a.setAttribute('download', '');
-                                document.body.appendChild(a);
-                                a.click();
-                                a.remove();
-                            }
-                        } else {
-                            layerMsg(data.result, { icon: 2, time: 4000 });
-                            if (typeof config.onError === 'function') config.onError(data, api);
+                var formData = new FormData(formEl);
+                var beforeResult;
+                if (typeof config.beforeSubmit === 'function') {
+                    beforeResult = config.beforeSubmit(readFormData(), api, formData);
+                    if (beforeResult === false) return false;
+                    if (beforeResult != null) formData = beforeResult;
+                }
+                if (typeof config.onBeforeSubmit === 'function' && config.onBeforeSubmit(api) === false) return false;
+                hwaqFormSubmit(config.url || '/Api/contact/submit/uid/1.html', form(), {
+                    method: config.method || 'post', data: formData, dataType: config.dataType || 'json',
+                    onSuccess: function (data) {
+                        if (typeof config.onSuccess === 'function') config.onSuccess(data, api);
+                        if (model && !modelForm && modelUrl) {
+                            modelForm = true; close();
+                            var a = document.createElement('a'); a.href = modelUrl; a.setAttribute('download', '');
+                            document.body.appendChild(a); a.click(); if (a.parentNode) a.parentNode.removeChild(a);
                         }
-                    }
+                    }, onError: function (data) { if (typeof config.onError === 'function') config.onError(data, api); }
                 });
                 return false;
             });
@@ -2219,8 +2573,10 @@ $(document).ready(function () {
                 var lang = getLangSection('ajaxAbort').message;
                 var content = getAjaxField(settings && settings.data, 'content');
                 if (content && content.length < 15) {
+                    // Mark the request before abort so its submit error callback stays silent.
+                    jqXHR.hwaqContentTooShort = true;
                     closeLayerAll();
-                    layerMsg(lang, { icon: 2, time: 4000 });
+                    layerMsg(lang, { icon: 2, time: 6000 });
                     jqXHR.abort();
                 }
             });
@@ -2241,6 +2597,7 @@ $(document).ready(function () {
             return true;
         },
         Cookie_Privacy:function Cookie_Privacy(options) {
+            if (!isFeatureEnabled('cookiePrivacy')) { $('#hwaq_cookie_privacy').remove(); return false; }
             setRefreshEntry('cookiePrivacy', {
                 options: $.extend(true, {}, options || {})
             });
@@ -2421,7 +2778,21 @@ $(document).ready(function () {
         return $.plugin.refreshGlobals(overrides);
     };
     if (typeof window.refreshLang === 'undefined') window.refreshLang = window.hwaqRefreshLang;
-    if (typeof window.refreshHwaq === 'undefined') window.refreshHwaq = window.hwaqRefreshGlobals;
+
+    // refreshHwaq 保留原有全局刷新能力，并补充刷新插件默认功能。
+    // 保存已有同名函数，避免覆盖项目中原先挂载的自定义刷新逻辑。
+    var previousRefreshHwaq = window.refreshHwaq;
+    window.refreshHwaq = function (overrides) {
+        var result;
+        if (typeof previousRefreshHwaq === 'function') {
+            result = previousRefreshHwaq.call(window, overrides);
+        } else {
+            result = $.plugin.refreshGlobals(overrides);
+        }
+        $.plugin.refreshDefaultFeatures();
+        return result;
+    };
+
     scheduleGlobalRefreshAfterLang(false);
     $(window).off('load.hwaqLangSync').on('load.hwaqLangSync', function () {
         runGlobalRefresh(null, 'globals');

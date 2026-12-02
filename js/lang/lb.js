@@ -6,7 +6,10 @@ window.hwaqLangFiles.lb = {
         "sidebarObjectRequired": "Gitt w.e.g. en Objet un, zum Beispill {icon: html}.",
         "html2canvasMissing": "html2canvas ass néideg. Klickt op OK fir d'Download-Säit opzemaachen.",
         "componentPreparing": "De Komponent gëtt virbereet.",
-        "close": "Zoumaachen"
+        "close": "Zoumaachen",
+        "formDataError": "Formulardaten konnten net gelies ginn.",
+        "submitFailed": "Verschécke feelgeschloen.",
+        "networkError": "Netzwierkfehler. Probéiert w.e.g. nach eng Kéier."
     },
     "popUps": {
         "title": "Feedback schécken",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.lb = {
         "phone": "Telefon",
         "company": "Firma",
         "message": "Noriicht",
-        "send": "Schécken"
+        "send": "Schécken",
+    "selectPlaceholder": "Wielt w.e.g.",
+    "fileUploadAriaLabel": "Wielt Dateien oder zitt se heihinner fir eropzelueden",
+    "fileUploadTitle": "Klickt fir eng Datei ze wielen oder zitt se heihinner",
+    "fileUploadSubtitle": "Datei-Upload gëtt ënnerstëtzt",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Alles zoumaachen",

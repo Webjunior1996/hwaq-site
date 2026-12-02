@@ -6,7 +6,10 @@ window.hwaqLangFiles.ca = {
         "sidebarObjectRequired": "Proporcioneu un objecte, per exemple {icon: html}.",
         "html2canvasMissing": "Es requereix html2canvas. Feu clic a D'acord per obrir la pàgina de descàrrega.",
         "componentPreparing": "El component s'està preparant.",
-        "close": "Tanca"
+        "close": "Tanca",
+        "formDataError": "No es poden llegir les dades del formulari.",
+        "submitFailed": "L'enviament ha fallat.",
+        "networkError": "Error de xarxa. Torneu-ho a provar."
     },
     "popUps": {
         "title": "Envia comentaris",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ca = {
         "phone": "Telèfon",
         "company": "Empresa",
         "message": "Missatge",
-        "send": "Envia"
+        "send": "Envia",
+    "selectPlaceholder": "Seleccioneu",
+    "fileUploadAriaLabel": "Trieu o deixeu anar fitxers per pujar-los",
+    "fileUploadTitle": "Feu clic per triar un fitxer o arrossegueu-lo aquí",
+    "fileUploadSubtitle": "S’admet la pujada de fitxers",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tanca-ho tot",

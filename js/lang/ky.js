@@ -6,7 +6,10 @@ window.hwaqLangFiles.ky = {
         "sidebarObjectRequired": "Объектти көрсөтүңүз, мисалы {icon: html}.",
         "html2canvasMissing": "html2canvas талап кылынат. Жүктөө баракчасын ачуу үчүн OK баскычын басыңыз.",
         "componentPreparing": "Компонент даярдалууда.",
-        "close": "Жабуу"
+        "close": "Жабуу",
+        "formDataError": "Форманын маалыматтарын окуу мүмкүн эмес.",
+        "submitFailed": "Жөнөтүү ишке ашкан жок.",
+        "networkError": "Тармак катасы. Кайталап көрүңүз."
     },
     "popUps": {
         "title": "Пикир жиберүү",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ky = {
         "phone": "Телефон",
         "company": "Компания",
         "message": "Билдирүү",
-        "send": "Жиберүү"
+        "send": "Жиберүү",
+    "selectPlaceholder": "Тандаңыз",
+    "fileUploadAriaLabel": "Жүктөө үчүн файлдарды тандаңыз же бул жерге таштаңыз",
+    "fileUploadTitle": "Файл тандоо үчүн басыңыз же аны бул жакка сүйрөңүз",
+    "fileUploadSubtitle": "Файл жүктөө колдоого алынат",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Баарын жабуу",

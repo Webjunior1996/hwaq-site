@@ -6,7 +6,10 @@ window.hwaqLangFiles.ig = {
         "sidebarObjectRequired": "Biko nye ihe, dịka ọmụmaatụ {icon: html}.",
         "html2canvasMissing": "html2canvas dị mkpa. Pịa OK iji mepee ibe nbudata.",
         "componentPreparing": "Ngwa ahụ na-akwado.",
-        "close": "Mechie"
+        "close": "Mechie",
+        "formDataError": "Enweghị ike ịgụ data ụdị.",
+        "submitFailed": "Ntinye agaghị nke ọma.",
+        "networkError": "Njehie netwọk. Biko nwaa ọzọ."
     },
     "popUps": {
         "title": "Ziga nzaghachi",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ig = {
         "phone": "Ekwentị",
         "company": "Ụlọ ọrụ",
         "message": "Ozi",
-        "send": "Ziga"
+        "send": "Ziga",
+    "selectPlaceholder": "Biko họrọ",
+    "fileUploadAriaLabel": "Họrọ faịlụ ma ọ bụ tụba ha ebe a iji bulite",
+    "fileUploadTitle": "Pịa iji họrọ faịlụ ma ọ bụ dọrọ ya ebe a",
+    "fileUploadSubtitle": "A na-akwado ibulite faịlụ",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Mechie niile",

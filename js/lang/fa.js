@@ -6,7 +6,10 @@ window.hwaqLangFiles.fa = {
         "sidebarObjectRequired": "لطفاً یک شیء ارائه دهید، برای مثال {icon: html}.",
         "html2canvasMissing": "html2canvas الزامی است. برای باز کردن صفحه دانلود روی OK کلیک کنید.",
         "componentPreparing": "کامپوننت در حال آماده‌سازی است.",
-        "close": "بستن"
+        "close": "بستن",
+        "formDataError": "خواندن داده‌های فرم ممکن نیست.",
+        "submitFailed": "ارسال ناموفق بود.",
+        "networkError": "خطای شبکه. لطفاً دوباره تلاش کنید."
     },
     "popUps": {
         "title": "ارسال بازخورد",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.fa = {
         "phone": "تلفن",
         "company": "شرکت",
         "message": "پیام",
-        "send": "ارسال"
+        "send": "ارسال",
+    "selectPlaceholder": "انتخاب کنید",
+    "fileUploadAriaLabel": "فایل‌ها را برای بارگذاری انتخاب یا اینجا رها کنید",
+    "fileUploadTitle": "برای انتخاب فایل کلیک کنید یا آن را اینجا بکشید",
+    "fileUploadSubtitle": "بارگذاری فایل پشتیبانی می‌شود",
+    "fileNameSeparator": "، "
     },
     "shoppingCart": {
         "close": "بستن همه",

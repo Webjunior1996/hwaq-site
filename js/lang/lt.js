@@ -6,7 +6,10 @@ window.hwaqLangFiles.lt = {
         "sidebarObjectRequired": "Pateikite objektą, pavyzdžiui, {icon: html}.",
         "html2canvasMissing": "Būtinas html2canvas. Spustelėkite OK, kad atidarytumėte atsisiuntimo puslapį.",
         "componentPreparing": "Komponentas ruošiamas.",
-        "close": "Uždaryti"
+        "close": "Uždaryti",
+        "formDataError": "Nepavyko nuskaityti formos duomenų.",
+        "submitFailed": "Siuntimas nepavyko.",
+        "networkError": "Tinklo klaida. Bandykite dar kartą."
     },
     "popUps": {
         "title": "Pateikti atsiliepimą",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.lt = {
         "phone": "Telefonas",
         "company": "Įmonė",
         "message": "Žinutė",
-        "send": "Siųsti"
+        "send": "Siųsti",
+    "selectPlaceholder": "Pasirinkite",
+    "fileUploadAriaLabel": "Pasirinkite arba vilkite failus, kuriuos norite įkelti",
+    "fileUploadTitle": "Spustelėkite, kad pasirinktumėte failą, arba vilkite jį čia",
+    "fileUploadSubtitle": "Palaikomas failų įkėlimas",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Uždaryti visus",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.ceb = {
         "sidebarObjectRequired": "Palihug paghatag og butang, pananglitan {icon: html}.",
         "html2canvasMissing": "Kinahanglan ang html2canvas. Pag-klik sa OK aron maablihan ang panid sa pag-download.",
         "componentPreparing": "Ang komponent giandam na.",
-        "close": "Isira"
+        "close": "Isira",
+        "formDataError": "Dili mabasa ang datos sa porma.",
+        "submitFailed": "Napakyas ang pagsumite.",
+        "networkError": "Sayop sa network. Palihog sulayi pag-usab."
     },
     "popUps": {
         "title": "Ipadala ang feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ceb = {
         "phone": "Telepono",
         "company": "Kompanya",
         "message": "Mensahe",
-        "send": "Ipadala"
+        "send": "Ipadala",
+    "selectPlaceholder": "Palihog pagpili",
+    "fileUploadAriaLabel": "Pilia o ihulog dinhi ang mga file aron i-upload",
+    "fileUploadTitle": "I-klik aron mopili og file o i-drag kini dinhi",
+    "fileUploadSubtitle": "Gisuportahan ang pag-upload sa file",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Isira ang tanan",

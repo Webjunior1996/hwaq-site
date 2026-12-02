@@ -6,7 +6,10 @@ window.hwaqLangFiles.id = {
         "sidebarObjectRequired": "Harap berikan sebuah objek, misalnya {icon: html}.",
         "html2canvasMissing": "html2canvas diperlukan. Klik OK untuk membuka halaman unduhan.",
         "componentPreparing": "Komponen sedang disiapkan.",
-        "close": "Tutup"
+        "close": "Tutup",
+        "formDataError": "Tidak dapat membaca data formulir.",
+        "submitFailed": "Pengiriman gagal.",
+        "networkError": "Kesalahan jaringan. Silakan coba lagi."
     },
     "popUps": {
         "title": "Kirim masukan",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.id = {
         "phone": "Telepon",
         "company": "Perusahaan",
         "message": "Pesan",
-        "send": "Kirim"
+        "send": "Kirim",
+    "selectPlaceholder": "Silakan pilih",
+    "fileUploadAriaLabel": "Pilih atau letakkan file untuk diunggah",
+    "fileUploadTitle": "Klik untuk memilih file atau seret ke sini",
+    "fileUploadSubtitle": "Unggah file didukung",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tutup Semua",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.st = {
         "sidebarObjectRequired": "Ka kopo fana ka ntho, mohlala {icon: html}.",
         "html2canvasMissing": "html2canvas ea hlokahala. Tobetsa OK ho bula leqephe la ho jarolla.",
         "componentPreparing": "Karolo e ntse e itokisetsa.",
-        "close": "Koala"
+        "close": "Koala",
+        "formDataError": "Ha ho khonehe ho bala data ya foromo.",
+        "submitFailed": "Ho romela ho hlotsoe.",
+        "networkError": "Phoso ya netweke. Ka kopo leka hape."
     },
     "popUps": {
         "title": "Romela maikutlo",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.st = {
         "phone": "Mohala",
         "company": "Khamphani",
         "message": "Molaetsa",
-        "send": "Romela"
+        "send": "Romela",
+    "selectPlaceholder": "Ka kopo khetha",
+    "fileUploadAriaLabel": "Khetha kapa lahlela lifaele mona ho li kenya",
+    "fileUploadTitle": "Tobetsa ho khetha faele kapa e hulele mona",
+    "fileUploadSubtitle": "Ho kenya lifaele hoa tšehetsoa",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Koala Tsohle",

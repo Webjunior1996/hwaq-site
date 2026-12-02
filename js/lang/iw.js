@@ -6,7 +6,10 @@ window.hwaqLangFiles.iw = {
         "sidebarObjectRequired": "אנא ספק אובייקט, לדוגמה {icon: html}.",
         "html2canvasMissing": "נדרש html2canvas. לחץ על אישור כדי לפתוח את דף ההורדה.",
         "componentPreparing": "הרכיב מוכן.",
-        "close": "סגור"
+        "close": "סגור",
+        "formDataError": "לא ניתן לקרוא את נתוני הטופס.",
+        "submitFailed": "השליחה נכשלה.",
+        "networkError": "שגיאת רשת. נא לנסות שוב."
     },
     "popUps": {
         "title": "שלח משוב",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.iw = {
         "phone": "טלפון",
         "company": "חברה",
         "message": "הודעה",
-        "send": "שלח"
+        "send": "שלח",
+    "selectPlaceholder": "נא לבחור",
+    "fileUploadAriaLabel": "בחר קבצים או גרור אותם לכאן להעלאה",
+    "fileUploadTitle": "לחץ לבחירת קובץ או גרור אותו לכאן",
+    "fileUploadSubtitle": "העלאת קבצים נתמכת",
+    "fileNameSeparator": "، "
     },
     "shoppingCart": {
         "close": "סגור הכל",

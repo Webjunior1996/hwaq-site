@@ -6,7 +6,10 @@ window.hwaqLangFiles.ny = {
         "sidebarObjectRequired": "Chonde perekani chinthu, mwachitsanzo {icon: html}.",
         "html2canvasMissing": "html2canvas ikufunika. Dinani OK kuti mutsegule tsamba lotsitsa.",
         "componentPreparing": "Chigawo chikukonzekera.",
-        "close": "Tseka"
+        "close": "Tseka",
+        "formDataError": "Sindingathe kuwerenga deta ya fomu.",
+        "submitFailed": "Kutumiza kwalephera.",
+        "networkError": "Vuto la netiweki. Chonde yesaninso."
     },
     "popUps": {
         "title": "Tumizani ndemanga",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ny = {
         "phone": "Foni",
         "company": "Kampani",
         "message": "Uthenga",
-        "send": "Tumizani"
+        "send": "Tumizani",
+    "selectPlaceholder": "Chonde sankhani",
+    "fileUploadAriaLabel": "Sankhani kapena kusiya mafayilo pano kuti mukweze",
+    "fileUploadTitle": "Dinani kuti musankhe fayilo kapena ikokereni pano",
+    "fileUploadSubtitle": "Kukweza mafayilo kumathandizidwa",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Tsekani zonse",

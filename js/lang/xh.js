@@ -6,7 +6,10 @@ window.hwaqLangFiles.xh = {
         "sidebarObjectRequired": "Nceda unike into, umzekelo {icon: html}.",
         "html2canvasMissing": "Ihtml2canvas iyafuneka. Cofa u-OK ukuze uvule iphepha lokukhuphela.",
         "componentPreparing": "Icandelo liyalungiswa.",
-        "close": "Vala"
+        "close": "Vala",
+        "formDataError": "Akukwazekanga ukufunda idatha yefom.",
+        "submitFailed": "Ukuthumela kusilele.",
+        "networkError": "Impazamo yenethiwekhi. Nceda uzame kwakhona."
     },
     "popUps": {
         "title": "Thumela ingxelo",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.xh = {
         "phone": "Ifowuni",
         "company": "Inkampani",
         "message": "Umyalezo",
-        "send": "Thumela"
+        "send": "Thumela",
+    "selectPlaceholder": "Nceda ukhethe",
+    "fileUploadAriaLabel": "Khetha okanye ulahle iifayile apha ukuze uzilayishe",
+    "fileUploadTitle": "Cofa ukukhetha ifayile okanye uyitsalele apha",
+    "fileUploadSubtitle": "Ukulayishwa kweefayile kuyaxhaswa",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Vala Konke",

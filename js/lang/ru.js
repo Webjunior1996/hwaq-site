@@ -6,7 +6,10 @@ window.hwaqLangFiles.ru = {
         "sidebarObjectRequired": "Предоставьте объект, например {icon: html}.",
         "html2canvasMissing": "Требуется html2canvas. Нажмите ОК, чтобы открыть страницу загрузки.",
         "componentPreparing": "Компонент подготавливается.",
-        "close": "Закрыть"
+        "close": "Закрыть",
+        "formDataError": "Не удалось прочитать данные формы.",
+        "submitFailed": "Не удалось отправить.",
+        "networkError": "Ошибка сети. Попробуйте ещё раз."
     },
     "popUps": {
         "title": "Отправить отзыв",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ru = {
         "phone": "Телефон",
         "company": "Компания",
         "message": "Сообщение",
-        "send": "Отправить"
+        "send": "Отправить",
+    "selectPlaceholder": "Выберите",
+    "fileUploadAriaLabel": "Выберите файлы или перетащите их для загрузки",
+    "fileUploadTitle": "Нажмите, чтобы выбрать файл, или перетащите его сюда",
+    "fileUploadSubtitle": "Поддерживается загрузка файлов",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Закрыть все",

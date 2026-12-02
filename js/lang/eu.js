@@ -6,7 +6,10 @@ window.hwaqLangFiles.eu = {
         "sidebarObjectRequired": "Mesedez, eman objektu bat, adibidez {icon: html}.",
         "html2canvasMissing": "html2canvas beharrezkoa da. Egin klik OK deskargaren orria irekitzeko.",
         "componentPreparing": "Osagaia prestatzen ari da.",
-        "close": "Itxi"
+        "close": "Itxi",
+        "formDataError": "Ezin dira formularioaren datuak irakurri.",
+        "submitFailed": "Bidalketak huts egin du.",
+        "networkError": "Sareko errorea. Saiatu berriro."
     },
     "popUps": {
         "title": "Bidali iritzia",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.eu = {
         "phone": "Telefonoa",
         "company": "Enpresa",
         "message": "Mezua",
-        "send": "Bidali"
+        "send": "Bidali",
+    "selectPlaceholder": "Hautatu",
+    "fileUploadAriaLabel": "Aukeratu edo arrastatu fitxategiak kargatzeko",
+    "fileUploadTitle": "Egin klik fitxategi bat aukeratzeko edo arrastatu hona",
+    "fileUploadSubtitle": "Fitxategiak kargatzea onartzen da",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Itxi denak",

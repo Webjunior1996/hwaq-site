@@ -6,7 +6,10 @@ window.hwaqLangFiles.ps = {
         "sidebarObjectRequired": "مهرباني وکړئ یو څیز وړاندې کړئ، د بیلګې په توګه {icon: html}.",
         "html2canvasMissing": "html2canvas اړین دی. د ډاونلوډ پاڼې د پرانیستلو لپاره OK کلیک وکړئ.",
         "componentPreparing": "برخه چمتو کیږي.",
-        "close": "بندول"
+        "close": "بندول",
+        "formDataError": "د فورم معلومات نشي لوستل کیدای.",
+        "submitFailed": "لیږل ناکام شو.",
+        "networkError": "د شبکې تېروتنه. لطفاً بیا هڅه وکړئ."
     },
     "popUps": {
         "title": "فیډبیک وړاندې کول",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ps = {
         "phone": "تلیفون",
         "company": "شرکت",
         "message": "پیغام",
-        "send": "لېږل"
+        "send": "لېږل",
+    "selectPlaceholder": "مهرباني وکړئ وټاکئ",
+    "fileUploadAriaLabel": "د پورته کولو لپاره فایلونه وټاکئ یا یې دلته وغورځوئ",
+    "fileUploadTitle": "د فایل ټاکلو لپاره کلیک وکړئ یا یې دلته راکش کړئ",
+    "fileUploadSubtitle": "د فایل پورته کول ملاتړ کېږي",
+    "fileNameSeparator": "، "
     },
     "shoppingCart": {
         "close": "ټول بندول",

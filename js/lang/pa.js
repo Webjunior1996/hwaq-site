@@ -6,7 +6,10 @@ window.hwaqLangFiles.pa = {
         "sidebarObjectRequired": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਸਤੂ ਪ੍ਰਦਾਨ ਕਰੋ, ਉਦਾਹਰਨ ਲਈ {icon: html}।",
         "html2canvasMissing": "html2canvas ਦੀ ਲੋੜ ਹੈ। ਡਾਊਨਲੋਡ ਪੰਨਾ ਖੋਲ੍ਹਣ ਲਈ OK 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
         "componentPreparing": "ਕੰਪੋਨੈਂਟ ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।",
-        "close": "ਬੰਦ ਕਰੋ"
+        "close": "ਬੰਦ ਕਰੋ",
+        "formDataError": "ਫਾਰਮ ਡੇਟਾ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।",
+        "submitFailed": "ਸਪੁਰਦ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ।",
+        "networkError": "ਨੈੱਟਵਰਕ ਗਲਤੀ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
     },
     "popUps": {
         "title": "ਫੀਡਬੈਕ ਭੇਜੋ",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.pa = {
         "phone": "ਫ਼ੋਨ",
         "company": "ਕੰਪਨੀ",
         "message": "ਸੁਨੇਹਾ",
-        "send": "ਭੇਜੋ"
+        "send": "ਭੇਜੋ",
+    "selectPlaceholder": "ਕਿਰਪਾ ਕਰਕੇ ਚੁਣੋ",
+    "fileUploadAriaLabel": "ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਫ਼ਾਈਲਾਂ ਚੁਣੋ ਜਾਂ ਇੱਥੇ ਛੱਡੋ",
+    "fileUploadTitle": "ਫ਼ਾਈਲ ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਇਸਨੂੰ ਇੱਥੇ ਖਿੱਚੋ",
+    "fileUploadSubtitle": "ਫ਼ਾਈਲ ਅੱਪਲੋਡ ਸਮਰਥਿਤ ਹੈ",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "ਸਭ ਬੰਦ ਕਰੋ",

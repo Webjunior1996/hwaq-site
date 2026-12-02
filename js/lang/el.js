@@ -6,7 +6,10 @@ window.hwaqLangFiles.el = {
         "sidebarObjectRequired": "Παρέχετε ένα αντικείμενο, για παράδειγμα {icon: html}.",
         "html2canvasMissing": "Απαιτείται html2canvas. Κάντε κλικ στο OK για να ανοίξετε τη σελίδα λήψης.",
         "componentPreparing": "Το στοιχείο προετοιμάζεται.",
-        "close": "Κλείσιμο"
+        "close": "Κλείσιμο",
+        "formDataError": "Δεν ήταν δυνατή η ανάγνωση των δεδομένων της φόρμας.",
+        "submitFailed": "Η υποβολή απέτυχε.",
+        "networkError": "Σφάλμα δικτύου. Δοκιμάστε ξανά."
     },
     "popUps": {
         "title": "Υποβολή σχολίων",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.el = {
         "phone": "Τηλέφωνο",
         "company": "Εταιρεία",
         "message": "Μήνυμα",
-        "send": "Αποστολή"
+        "send": "Αποστολή",
+    "selectPlaceholder": "Επιλέξτε",
+    "fileUploadAriaLabel": "Επιλέξτε ή αποθέστε αρχεία για μεταφόρτωση",
+    "fileUploadTitle": "Κάντε κλικ για επιλογή αρχείου ή σύρετέ το εδώ",
+    "fileUploadSubtitle": "Υποστηρίζεται η μεταφόρτωση αρχείων",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Κλείσιμο όλων",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.hu = {
         "sidebarObjectRequired": "Kérjük, adjon meg egy objektumot, például {icon: html}.",
         "html2canvasMissing": "A html2canvas szükséges. A letöltési oldal megnyitásához kattintson az OK gombra.",
         "componentPreparing": "A komponens előkészítés alatt áll.",
-        "close": "Bezárás"
+        "close": "Bezárás",
+        "formDataError": "Az űrlap adatai nem olvashatók.",
+        "submitFailed": "A beküldés sikertelen.",
+        "networkError": "Hálózati hiba. Kérjük, próbálja újra."
     },
     "popUps": {
         "title": "Visszajelzés küldése",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.hu = {
         "phone": "Telefon",
         "company": "Cég",
         "message": "Üzenet",
-        "send": "Küldés"
+        "send": "Küldés",
+    "selectPlaceholder": "Válasszon",
+    "fileUploadAriaLabel": "Válasszon fájlokat, vagy húzza ide őket feltöltéshez",
+    "fileUploadTitle": "Kattintson a fájl kiválasztásához, vagy húzza ide",
+    "fileUploadSubtitle": "A fájlfeltöltés támogatott",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Összes bezárása",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.sn = {
         "sidebarObjectRequired": "Ndapota ipa chinhu, semuenzaniso {icon: html}.",
         "html2canvasMissing": "html2canvas inodiwa. Dzvanya OK kuti uvhure peji rekudhawunirodha.",
         "componentPreparing": "Chikamu chiri kugadzirira.",
-        "close": "Vhara"
+        "close": "Vhara",
+        "formDataError": "Hatikwanisi kuverenga data yefomu.",
+        "submitFailed": "Kutumira kwakundikana.",
+        "networkError": "Kanganiso yetiweki. Ndapota edza zvakare."
     },
     "popUps": {
         "title": "Tumira mhinduro",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sn = {
         "phone": "Nhare",
         "company": "Kambani",
         "message": "Mharidzo",
-        "send": "Tumira"
+        "send": "Tumira",
+    "selectPlaceholder": "Ndapota sarudza",
+    "fileUploadAriaLabel": "Sarudza kana donhedza mafaira pano kuti uise",
+    "fileUploadTitle": "Dzvanya kusarudza faira kana riikweve pano",
+    "fileUploadSubtitle": "Kuiswa kwemafaira kunotsigirwa",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Vhara Zvese",

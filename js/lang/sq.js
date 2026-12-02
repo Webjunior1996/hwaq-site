@@ -6,7 +6,10 @@ window.hwaqLangFiles.sq = {
         "sidebarObjectRequired": "Ju lutemi jepni një objekt, për shembull {icon: html}.",
         "html2canvasMissing": "Kërkohet html2canvas. Klikoni OK për të hapur faqen e shkarkimit.",
         "componentPreparing": "Komponenti po përgatitet.",
-        "close": "Mbyll"
+        "close": "Mbyll",
+        "formDataError": "Nuk mund të lexohen të dhënat e formularit.",
+        "submitFailed": "Dërgimi dështoi.",
+        "networkError": "Gabim rrjeti. Ju lutemi provoni përsëri."
     },
     "popUps": {
         "title": "Dërgo komente",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sq = {
         "phone": "Telefoni",
         "company": "Kompania",
         "message": "Mesazhi",
-        "send": "Dërgo"
+        "send": "Dërgo",
+    "selectPlaceholder": "Ju lutemi zgjidhni",
+    "fileUploadAriaLabel": "Zgjidhni ose hidhni skedarët për t’i ngarkuar",
+    "fileUploadTitle": "Klikoni për të zgjedhur një skedar ose tërhiqeni këtu",
+    "fileUploadSubtitle": "Ngarkimi i skedarëve mbështetet",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Mbyll të gjitha",

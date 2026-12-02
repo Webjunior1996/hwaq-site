@@ -6,7 +6,10 @@ window.hwaqLangFiles.sv = {
         "sidebarObjectRequired": "Ange ett objekt, till exempel {icon: html}.",
         "html2canvasMissing": "html2canvas krävs. Klicka på OK för att öppna nedladdningssidan.",
         "componentPreparing": "Komponenten förbereds.",
-        "close": "Stäng"
+        "close": "Stäng",
+        "formDataError": "Det gick inte att läsa formulärdata.",
+        "submitFailed": "Det gick inte att skicka.",
+        "networkError": "Nätverksfel. Försök igen."
     },
     "popUps": {
         "title": "Skicka feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.sv = {
         "phone": "Telefon",
         "company": "Företag",
         "message": "Meddelande",
-        "send": "Skicka"
+        "send": "Skicka",
+    "selectPlaceholder": "Välj",
+    "fileUploadAriaLabel": "Välj eller släpp filer här för att ladda upp",
+    "fileUploadTitle": "Klicka för att välja en fil eller dra den hit",
+    "fileUploadSubtitle": "Filuppladdning stöds",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Stäng alla",

@@ -6,7 +6,10 @@ window.hwaqLangFiles.ku = {
         "sidebarObjectRequired": "Ji kerema xwe tiştekê bidin, mînak {icon: html}.",
         "html2canvasMissing": "html2canvas pêwîst e. Ji bo vekirina rûpela daxistinê OK bikirtînin.",
         "componentPreparing": "Pêkhate tê amadekirin.",
-        "close": "Girtin"
+        "close": "Girtin",
+        "formDataError": "Nikare daneyên formê bixwîne.",
+        "submitFailed": "Şandin bi ser neket.",
+        "networkError": "Çewtiya torê. Ji kerema xwe dîsa biceribîne."
     },
     "popUps": {
         "title": "Paşragihandin bişînin",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.ku = {
         "phone": "Telefon",
         "company": "Pargîdanî",
         "message": "Peyam",
-        "send": "Şandin"
+        "send": "Şandin",
+    "selectPlaceholder": "Hilbijêrin",
+    "fileUploadAriaLabel": "Ji bo barkirinê pelan hilbijêrin an li vir berdin",
+    "fileUploadTitle": "Ji bo hilbijartina pelekê bikirtînin an wê vir bikişînin",
+    "fileUploadSubtitle": "Barkirina pelan tê piştgirîkirin",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Giş Bigire",

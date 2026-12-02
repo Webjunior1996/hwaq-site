@@ -6,7 +6,10 @@ window.hwaqLangFiles.haw = {
         "sidebarObjectRequired": "E ʻoluʻolu e hāʻawi i mea, e laʻa {icon: html}.",
         "html2canvasMissing": "Pono ka html2canvas. Kaomi iā OK e wehe i ka ʻaoʻao hoʻoiho.",
         "componentPreparing": "Ke hoʻomākaukau nei ka ʻāpana.",
-        "close": "Paʻa"
+        "close": "Paʻa",
+        "formDataError": "ʻAʻole hiki ke heluhelu i ka ʻikepili o ka palapala.",
+        "submitFailed": "Ua hāʻule ka hoʻouna ʻana.",
+        "networkError": "Hewa pūnaewele. E hoʻāʻo hou."
     },
     "popUps": {
         "title": "Waiho i ka manaʻo",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.haw = {
         "phone": "Kelepona",
         "company": "Hui",
         "message": "ʻOlelo",
-        "send": "Waiho"
+        "send": "Waiho",
+    "selectPlaceholder": "E ʻoluʻolu e koho",
+    "fileUploadAriaLabel": "Koho a hoʻokuʻu paha i nā faila e hoʻouka",
+    "fileUploadTitle": "Kaomi e koho i kahi faila a kauō mai ma ʻaneʻi",
+    "fileUploadSubtitle": "Kākoʻo ʻia ka hoʻouka faila",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Paʻa a pau",

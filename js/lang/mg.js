@@ -6,7 +6,10 @@ window.hwaqLangFiles.mg = {
         "sidebarObjectRequired": "Azafady, omeo zavatra iray, ohatra {icon: html}.",
         "html2canvasMissing": "Ilaina ny html2canvas. Tsindrio ny OK hanokafana ny pejy fisintomana.",
         "componentPreparing": "Efa miomana ny singa.",
-        "close": "Akatony"
+        "close": "Akatony",
+        "formDataError": "Tsy afaka mamaky ny angon-drakitra amin'ny taratasy.",
+        "submitFailed": "Tsy nety ny fandefasana.",
+        "networkError": "Hadisoana tambajotra. Andramo indray."
     },
     "popUps": {
         "title": "Handefa hevitra",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.mg = {
         "phone": "Telefaonina",
         "company": "Orinasa",
         "message": "Hafatra",
-        "send": "Handefa"
+        "send": "Handefa",
+    "selectPlaceholder": "Misafidiana",
+    "fileUploadAriaLabel": "Misafidiana na alefaso eto ny rakitra hampidirina",
+    "fileUploadTitle": "Tsindrio hisafidianana rakitra na tariho eto",
+    "fileUploadSubtitle": "Tohanana ny fampidirana rakitra",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Akatony daholo",

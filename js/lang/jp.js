@@ -6,7 +6,10 @@ window.hwaqLangFiles.jp = {
         "sidebarObjectRequired": "オブジェクトを指定してください。例: {icon: html}。",
         "html2canvasMissing": "html2canvas が必要です。OK をクリックするとダウンロードページが開きます。",
         "componentPreparing": "コンポーネントを準備しています。",
-        "close": "閉じる"
+        "close": "閉じる",
+        "formDataError": "フォームデータを読み取れませんでした。",
+        "submitFailed": "送信に失敗しました。",
+        "networkError": "ネットワークエラーです。もう一度お試しください。"
     },
     "popUps": {
         "title": "フィードバックを送信",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.jp = {
         "phone": "電話",
         "company": "会社名",
         "message": "メッセージ",
-        "send": "送信"
+        "send": "送信",
+    "selectPlaceholder": "選択してください",
+    "fileUploadAriaLabel": "ファイルを選択またはドロップしてアップロード",
+    "fileUploadTitle": "クリックしてファイルを選択するか、ここにドラッグ",
+    "fileUploadSubtitle": "ファイルのアップロードに対応",
+    "fileNameSeparator": "、"
     },
     "shoppingCart": {
         "close": "すべて閉じる",

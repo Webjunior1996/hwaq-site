@@ -6,7 +6,10 @@ window.hwaqLangFiles.tw = {
         "sidebarObjectRequired": "請提供物件，例如 {icon: html}。",
         "html2canvasMissing": "需要 html2canvas。按一下「確定」開啟下載頁面。",
         "componentPreparing": "元件準備中。",
-        "close": "關閉"
+        "close": "關閉",
+        "formDataError": "無法讀取表單資料。",
+        "submitFailed": "提交失敗。",
+        "networkError": "網路錯誤，請重試。"
     },
     "popUps": {
         "title": "提交意見",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.tw = {
         "phone": "電話",
         "company": "公司",
         "message": "訊息",
-        "send": "傳送"
+        "send": "傳送",
+    "selectPlaceholder": "請選擇",
+    "fileUploadAriaLabel": "選擇檔案或將檔案拖放到此處上傳",
+    "fileUploadTitle": "點擊選擇檔案或將檔案拖到此處",
+    "fileUploadSubtitle": "支援檔案上傳",
+    "fileNameSeparator": "、"
     },
     "shoppingCart": {
         "close": "全部關閉",

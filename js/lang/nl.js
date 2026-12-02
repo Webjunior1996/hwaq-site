@@ -6,7 +6,10 @@ window.hwaqLangFiles.nl = {
         "sidebarObjectRequired": "Geef een object op, bijvoorbeeld {icon: html}.",
         "html2canvasMissing": "html2canvas is vereist. Klik op OK om de downloadpagina te openen.",
         "componentPreparing": "Het onderdeel wordt voorbereid.",
-        "close": "Sluiten"
+        "close": "Sluiten",
+        "formDataError": "Formuliergegevens kunnen niet worden gelezen.",
+        "submitFailed": "Verzenden mislukt.",
+        "networkError": "Netwerkfout. Probeer het opnieuw."
     },
     "popUps": {
         "title": "Feedback verzenden",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.nl = {
         "phone": "Telefoon",
         "company": "Bedrijf",
         "message": "Bericht",
-        "send": "Verzenden"
+        "send": "Verzenden",
+    "selectPlaceholder": "Selecteer",
+    "fileUploadAriaLabel": "Kies bestanden of sleep ze hierheen om te uploaden",
+    "fileUploadTitle": "Klik om een bestand te kiezen of sleep het hierheen",
+    "fileUploadSubtitle": "Bestandsupload ondersteund",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Alles sluiten",

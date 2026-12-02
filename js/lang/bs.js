@@ -6,7 +6,10 @@ window.hwaqLangFiles.bs = {
         "sidebarObjectRequired": "Molimo navedite objekt, na primjer {icon: html}.",
         "html2canvasMissing": "Potreban je html2canvas. Kliknite OK za otvaranje stranice za preuzimanje.",
         "componentPreparing": "Komponenta se priprema.",
-        "close": "Zatvori"
+        "close": "Zatvori",
+        "formDataError": "Nije moguće pročitati podatke obrasca.",
+        "submitFailed": "Slanje nije uspjelo.",
+        "networkError": "Mrežna greška. Pokušajte ponovo."
     },
     "popUps": {
         "title": "Pošalji povratnu informaciju",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.bs = {
         "phone": "Telefon",
         "company": "Kompanija",
         "message": "Poruka",
-        "send": "Pošalji"
+        "send": "Pošalji",
+    "selectPlaceholder": "Odaberite",
+    "fileUploadAriaLabel": "Odaberite ili prevucite datoteke za otpremanje",
+    "fileUploadTitle": "Kliknite da odaberete datoteku ili je prevucite ovdje",
+    "fileUploadSubtitle": "Otpremanje datoteka je podržano",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Zatvori sve",

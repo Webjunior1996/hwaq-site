@@ -6,7 +6,10 @@ window.hwaqLangFiles.vi = {
         "sidebarObjectRequired": "Vui lòng cung cấp một đối tượng, ví dụ {icon: html}.",
         "html2canvasMissing": "Cần có html2canvas. Nhấp OK để mở trang tải xuống.",
         "componentPreparing": "Thành phần đang được chuẩn bị.",
-        "close": "Đóng"
+        "close": "Đóng",
+        "formDataError": "Không thể đọc dữ liệu biểu mẫu.",
+        "submitFailed": "Gửi không thành công.",
+        "networkError": "Lỗi mạng. Vui lòng thử lại."
     },
     "popUps": {
         "title": "Gửi phản hồi",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.vi = {
         "phone": "Điện thoại",
         "company": "Công ty",
         "message": "Tin nhắn",
-        "send": "Gửi"
+        "send": "Gửi",
+    "selectPlaceholder": "Vui lòng chọn",
+    "fileUploadAriaLabel": "Chọn hoặc thả tệp để tải lên",
+    "fileUploadTitle": "Nhấp để chọn tệp hoặc kéo tệp vào đây",
+    "fileUploadSubtitle": "Hỗ trợ tải tệp lên",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Đóng tất cả",

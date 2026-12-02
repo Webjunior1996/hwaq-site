@@ -6,7 +6,10 @@ window.hwaqLangFiles.da = {
         "sidebarObjectRequired": "Angiv venligst et objekt, for eksempel {icon: html}.",
         "html2canvasMissing": "html2canvas er påkrævet. Klik på OK for at åbne downloadsiden.",
         "componentPreparing": "Komponenten gøres klar.",
-        "close": "Luk"
+        "close": "Luk",
+        "formDataError": "Kan ikke læse formularoplysningerne.",
+        "submitFailed": "Afsendelsen mislykkedes.",
+        "networkError": "Netværksfejl. Prøv igen."
     },
     "popUps": {
         "title": "Send feedback",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.da = {
         "phone": "Telefon",
         "company": "Virksomhed",
         "message": "Besked",
-        "send": "Send"
+        "send": "Send",
+    "selectPlaceholder": "Vælg",
+    "fileUploadAriaLabel": "Vælg eller slip filer her for at uploade",
+    "fileUploadTitle": "Klik for at vælge en fil, eller træk den hertil",
+    "fileUploadSubtitle": "Filupload understøttes",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Luk alle",

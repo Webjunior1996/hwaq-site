@@ -6,7 +6,10 @@ window.hwaqLangFiles.lv = {
         "sidebarObjectRequired": "Lūdzu, norādiet objektu, piemēram, {icon: html}.",
         "html2canvasMissing": "Nepieciešams html2canvas. Noklikšķiniet uz OK, lai atvērtu lejupielādes lapu.",
         "componentPreparing": "Komponents tiek sagatavots.",
-        "close": "Aizvērt"
+        "close": "Aizvērt",
+        "formDataError": "Nevar nolasīt veidlapas datus.",
+        "submitFailed": "Nosūtīšana neizdevās.",
+        "networkError": "Tīkla kļūda. Lūdzu, mēģiniet vēlreiz."
     },
     "popUps": {
         "title": "Iesniegt atsauksmi",
@@ -17,7 +20,12 @@ window.hwaqLangFiles.lv = {
         "phone": "Tālrunis",
         "company": "Uzņēmums",
         "message": "Ziņojums",
-        "send": "Nosūtīt"
+        "send": "Nosūtīt",
+    "selectPlaceholder": "Atlasiet",
+    "fileUploadAriaLabel": "Atlasiet failus või velciet tos šeit, lai augšupielādētu",
+    "fileUploadTitle": "Noklikšķiniet, lai izvēlētos failu, vai velciet to šeit",
+    "fileUploadSubtitle": "Failu augšupielāde tiek atbalstīta",
+    "fileNameSeparator": "； "
     },
     "shoppingCart": {
         "close": "Aizvērt visu",
